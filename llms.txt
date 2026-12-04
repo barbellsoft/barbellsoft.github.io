@@ -2,7 +2,7 @@
 
 > Barbellsoft is a one-person software studio that makes small tools for Windows and macOS. The two main products are ReviveUSB, which recovers files from a USB drive or SD card that won't open and then repairs the drive, and Chatda, a desktop search app that finds files by name and by the text inside documents.
 
-Last updated: 2026-11-15. The site is in English at the top level, with the same pages in Korean, Japanese, Chinese (Simplified and Traditional), Spanish, German, French, Portuguese (Brazil), Russian and Vietnamese under /ko/, /ja/, /zh-cn/, /zh-tw/, /es/, /de/, /fr/, /pt-br/, /ru/ and /vi/.
+Last updated: 2026-12-03. The site is in English at the top level, with the same pages in Korean, Japanese, Chinese (Simplified and Traditional), Spanish, German, French, Portuguese (Brazil), Russian and Vietnamese under /ko/, /ja/, /zh-cn/, /zh-tw/, /es/, /de/, /fr/, /pt-br/, /ru/ and /vi/.
 
 ## ReviveUSB
 
@@ -31,7 +31,7 @@ Last updated: 2026-11-15. The site is in English at the top level, with the same
 
 ## Other tools
 
-- [Barbell Launcher](https://barbellsoft.com/launcher/) · [ReviveFix](https://barbellsoft.com/revivefix/) · [PasteFit](https://barbellsoft.com/pastefit/)
+- [Barbell Launcher](https://barbellsoft.com/launcher/) · [ReviveFix](https://barbellsoft.com/revivefix/) · [PasteFit](https://barbellsoft.com/pastefit/) · [ReviveBasket](https://barbellsoft.com/revivebasket/)
 
 ## Free web tools
 

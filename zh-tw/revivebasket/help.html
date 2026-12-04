@@ -25,13 +25,13 @@
 <meta property="og:description" content="免費的 Windows 工具，可救回已刪除並已從資源回收筒清空的檔案。它會在磁碟機上依原始名稱和資料夾找到這些檔案，並把你選取的檔案複製到另一個磁碟機。它只讀取所搜尋的磁碟機。">
 <meta property="og:url" content="https://barbellsoft.com/zh-tw/revivebasket/help.html">
 <meta property="og:locale" content="zh_TW">
-<meta property="og:image" content="https://barbellsoft.com/img/revivebasket.png">
-<meta property="og:image:width" content="256">
-<meta property="og:image:height" content="256">
+<meta property="og:image" content="https://barbellsoft.com/img/revivebasket-en.png">
+<meta property="og:image:width" content="640">
+<meta property="og:image:height" content="401">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="ReviveBasket 說明">
 <meta name="twitter:description" content="免費的 Windows 工具，可救回已刪除並已從資源回收筒清空的檔案。它會在磁碟機上依原始名稱和資料夾找到這些檔案，並把你選取的檔案複製到另一個磁碟機。它只讀取所搜尋的磁碟機。">
-<meta name="twitter:image" content="https://barbellsoft.com/img/revivebasket.png">
+<meta name="twitter:image" content="https://barbellsoft.com/img/revivebasket-en.png">
 <meta name="fediverse:creator" content="@barbellsoft@mastodon.social">
 <meta name="p:domain_verify" content="d0e7993e92b70f06ff9ad1d7e57e5e55">
 <meta name="google-site-verification" content="kuPAFE-9gfX8pwjG-Sh6KBzYLEz_0T4jk_n8jKTvDiU">
@@ -54,6 +54,8 @@
 <p class="callout">此說明頁面為英文。</p><div class="doc"><h1 id="revivebasket-help">ReviveBasket help</h1>
 <h2 id="what-it-does">What it does</h2>
 <p>ReviveBasket gets back files you deleted through the Recycle Bin, even after the bin was emptied. It finds them on the drive, shows their original names and folders, and copies the ones you pick to another drive. It only reads the drive it searches.</p>
+<h2 id="where-it-works-best">Where it works best</h2>
+<p>Hard disks and USB sticks formatted as NTFS. On an SSD, which is the C: drive of most recent PCs, Windows usually erases emptied files within seconds (TRIM), so they come back empty or not at all. On C: it can still get back files that Windows kept in a restore point.</p>
 <h2 id="before-you-start-act-quickly">Before you start: act quickly</h2>
 <p>When the Recycle Bin is emptied, Windows marks the space as free. Every new file written to that drive can take the place of a deleted one. On a system drive (C:) we saw a deleted file's record reused about one second after the bin was emptied.</p>
 <ul>
@@ -72,8 +74,9 @@
 <ul>
 <li>Works on NTFS drives (internal disks, external disks and USB sticks formatted as NTFS), including BitLocker drives that are unlocked.</li>
 <li>Finds files and folders that went through the Recycle Bin and were then emptied, or removed from the bin one at a time.</li>
+<li>On USB sticks, where Windows has no Recycle Bin, also finds files that were deleted directly.</li>
 <li>Marks a file when its content looks blank or overwritten, so you know which ones may not open.</li>
-<li>Does not find files deleted with Shift+Delete, and does not read FAT32 or exFAT drives.</li>
+<li>On other drives, does not find files deleted with Shift+Delete. Does not read FAT32 or exFAT drives.</li>
 <li>On many SSDs, Windows erases freed space shortly after deletion (TRIM). The program warns you when the drive is an SSD; files from such a drive often come back empty.</li>
 <li>Recovery is never guaranteed. The longer the drive is used after emptying the bin, the less comes back.</li>
 </ul></div>
