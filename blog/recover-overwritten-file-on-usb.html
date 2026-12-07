@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://barbellsoft.goatcounter.com; base-uri 'none'; form-action 'none'">
+<title>Can you recover an overwritten file on a USB drive? | Barbellsoft</title>
+<meta name="description" content="When you save or copy over a file on a USB drive, the old version is usually gone, but other copies and deleted older versions are worth checking.">
+<link rel="canonical" href="https://barbellsoft.com/blog/recover-overwritten-file-on-usb.html">
+<link rel="alternate" hreflang="en" href="https://barbellsoft.com/blog/recover-overwritten-file-on-usb.html">
+<link rel="alternate" hreflang="ko" href="https://barbellsoft.com/ko/blog/recover-overwritten-file-on-usb.html">
+<link rel="alternate" hreflang="x-default" href="https://barbellsoft.com/blog/recover-overwritten-file-on-usb.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Barbellsoft">
+<meta property="og:title" content="Can you recover an overwritten file on a USB drive? | Barbellsoft">
+<meta property="og:description" content="When you save or copy over a file on a USB drive, the old version is usually gone, but other copies and deleted older versions are worth checking.">
+<meta property="og:url" content="https://barbellsoft.com/blog/recover-overwritten-file-on-usb.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://barbellsoft.com/img/og/screenshot-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Can you recover an overwritten file on a USB drive? | Barbellsoft">
+<meta name="twitter:description" content="When you save or copy over a file on a USB drive, the old version is usually gone, but other copies and deleted older versions are worth checking.">
+<meta name="twitter:image" content="https://barbellsoft.com/img/og/screenshot-en.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Can you recover an overwritten file on a USB drive?", "description": "When you save or copy over a file on a USB drive, the old version is usually gone, but other copies and deleted older versions are worth checking.", "datePublished": "2026-12-07", "inLanguage": "en", "url": "https://barbellsoft.com/blog/recover-overwritten-file-on-usb.html", "image": "https://barbellsoft.com/img/screenshot-en.png", "author": {"@id": "https://barbellsoft.com/#org"}, "publisher": {"@type": "Organization", "@id": "https://barbellsoft.com/#org", "name": "Barbellsoft", "url": "https://barbellsoft.com/", "logo": "https://barbellsoft.com/img/barbellsoft.svg", "sameAs": ["https://github.com/barbellsoft", "https://mastodon.social/@barbellsoft", "https://bsky.app/profile/barbellsoft.com"]}}</script>
+<meta name="fediverse:creator" content="@barbellsoft@mastodon.social">
+<meta name="p:domain_verify" content="d0e7993e92b70f06ff9ad1d7e57e5e55">
+<meta name="google-site-verification" content="kuPAFE-9gfX8pwjG-Sh6KBzYLEz_0T4jk_n8jKTvDiU">
+<meta name="naver-site-verification" content="28209335732750759de9bda32b4e2206d48731d2">
+<link rel="icon" href="../img/barbellsoft.svg?v=ecd6ffa7" type="image/svg+xml">
+<link rel="icon" href="../img/icon-96.png?v=22b56a12" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png?v=f9686b1e">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#1c1c1c">
+<link rel="stylesheet" href="../style.css?v=56bce451">
+<meta name="google-adsense-account" content="ca-pub-3954424837501873">
+<script src="../theme.js?v=fd2f7cbd"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap"><a class="brand" href="../index.html"><img src="../img/barbellsoft.svg?v=ecd6ffa7" alt="" width="28" height="28"><span class="word">Barbell<em>soft</em></span></a><nav class="nav" aria-label="Main"><a href="../revivebasket/index.html">ReviveBasket</a><a href="../launcher/index.html">Barbell Launcher</a><a href="../revive/index.html">ReviveUSB</a><a href="../chatda/index.html">Chatda</a><a href="../revivefix/index.html">ReviveFix</a><a href="../pastefit/index.html">PasteFit</a><a href="../about.html">About</a><a href="../feedback.html">Feedback</a><a href="../donate.html">Donate</a><a href="../blog/index.html" aria-current="page">Blog</a></nav></div></header>
+
+<main id="main"><div class="wrap">
+<p class="meta"><a href="index.html">Blog</a> · 2026-12-07</p><h1>Can you recover an overwritten file on a USB drive?</h1><div class="doc prose"><p>You opened a document from a USB stick, worked on it and saved. Or you copied a folder onto the stick, Windows said a file with the same name was already there, and you clicked <strong>Replace the file in the destination</strong>. Now you need what was in the old version, and the stick only has the new one.</p>
+<p>The content that was replaced is usually gone, and no recovery program can bring it back. ReviveUSB can't either. There are still a few places where an older copy often survives, one of them on the stick itself, and they are worth checking before you give up.</p>
+<h2 id="why-an-overwritten-file-is-different-from-a-deleted-one">Why an overwritten file is different from a deleted one</h2>
+<p>A drive keeps an index, the filesystem, that records which file is stored where and under what name. When you delete a file, the data itself usually stays on the drive. Only the index entry that points to it is removed, which is why deleted files can often be recovered.</p>
+<p>Saving over a file works the other way around. The name stays and the index entry stays, but it now points at the new content. Depending on the program you saved from, the new content may have gone into the same place on the drive, or the old space was released and reused by the next thing written. Once new data has been written on top of the old data, the old data can't be recovered. A recovery program reads what is on the drive, and the old bytes are no longer there to read.</p>
+<p>A USB stick also keeps no history of earlier versions that a program could roll back to.</p>
+<h2 id="stop-writing-to-the-stick">Stop writing to the stick</h2>
+<p>Stop saving to the USB drive now. Don't keep editing the file there, don't copy anything onto it and don't format it. If Windows offers to scan and repair the drive, don't click Yes. Each new write can land on space that still holds an older copy of something you want. Eject the stick and leave it unplugged until you're ready to check it.</p>
+<h2 id="look-for-another-copy-first">Look for another copy first</h2>
+<p>The old version is most often found somewhere other than the USB stick. Before you run any recovery, check these places:</p>
+<ul>
+<li>The PC the file came from. If you copied it onto the stick from a computer, the original may still be in that folder, in Downloads or in that PC's Recycle Bin.</li>
+<li>Mail and chat. If you ever sent the file to someone, or to yourself, that attachment is the version from that day.</li>
+<li>Backed-up or synced folders on your PC, if you use any. In File Explorer you can also right-click the original folder on the PC and open <strong>Properties</strong> &gt; <strong>Previous Versions</strong>. It is often empty, but it only takes a moment to look.</li>
+<li>The program you edited it in. Many editors keep autosave or recovery copies on the PC rather than on the stick, so look through its recent or recovered files.</li>
+</ul>
+<h2 id="when-an-older-copy-might-still-be-on-the-stick">When an older copy might still be on the stick</h2>
+<p>Sometimes the old version wasn't overwritten at all. It was deleted. That happens when you deleted the old file or folder first and then copied the new one in, or when you saved the new version under a different name and later deleted the old one. Some programs also save by writing a new file and removing the old one. You can't tell from outside which way yours worked.</p>
+<p>A deleted file stays on the drive until something new takes its space. If not much has been written to the stick since, there is a fair chance it can be read back, and checking only reads the drive.</p>
+<h2 id="checking-the-stick-with-reviveusb">Checking the stick with ReviveUSB</h2>
+<p>ReviveUSB is a Windows program, free up to 500 MB of recovered files per recovery; ReviveUSB Pro removes the limit for a one-time US$29.99. It runs on Windows 10 or 11 (64-bit) and needs administrator rights because it reads the disk directly. It isn't code-signed yet, so Windows SmartScreen may warn you; compare the file with the SHA-256 on the <a href="../revive/download.html">download page</a>, then choose <strong>More info</strong> and <strong>Run anyway</strong>. Save the download to your PC, not to the USB stick.</p>
+<ol>
+<li>Run <code>ReviveUSB.exe</code> and allow administrator rights. Plug in the stick, click <strong>Refresh</strong> and click your drive in the list.</li>
+<li>Click <strong>Back up to image</strong> and save the image on another drive. It needs as much free space as the stick's capacity, so a 128 GB stick needs 128 GB free. Backing up only reads the stick, and from then on you work on the copy.</li>
+<li>Click <strong>Recover files (names/paths)</strong>. Because a disk is selected, ReviveUSB first asks whether to read that disk directly. Click <strong>No</strong>, pick your <code>.img</code> file, and choose a folder on a healthy drive for the results.</li>
+</ol>
+<p>This method reads NTFS, FAT32 and exFAT and copies every file it finds with its name and folder, including deleted ones. Deleted files go into a separate <code>_deleted_files</code> folder, so an old copy never sits next to the current file. Open that folder and look for the older version under its old name.</p>
+<p>Read the log too. If the space of a deleted file was later taken by newer files, ReviveUSB lists that file with a warning that its contents are probably wrong. That is what a partly overwritten old version looks like: the name came back, but the content may belong to something newer. Open any recovered file before you rely on it.</p>
+<p>If names/paths finds nothing, run <strong>Recover files (signature)</strong> on the same image. It finds files by their content instead of the index, so they come back without names, numbered like <code>jpg_00001_@...</code>. docx, xlsx and pptx are ZIP files inside, so they come back with a <code>.zip</code> name; rename them. An older save may turn up among the results, but there is no way to know beforehand.</p>
+<h2 id="if-it-doesnt-work">If it doesn't work</h2>
+<p>If <code>_deleted_files</code> doesn't have the old version, or the file is listed with the warning and doesn't open properly, the old content was written over. Overwritten data can't be recovered by any software. What's left at that point are the copies outside the stick, so check the PC once more and ask the people you sent it to.</p>
+<p>The stick itself doesn't need repairing, so leave the repair buttons alone; <strong>Format</strong> and <strong>Full rebuild</strong> erase data. From now on, keep a second copy of anything important off the stick.</p>
+<p>The <a href="../revive/help.html">manual</a> explains every button, and the <a href="../revive/faq.html">FAQ</a> covers when recovery is and isn't possible.</p></div><aside class="callout post-cta"><p><strong>ReviveUSB</strong> · Broken USB? Get your files back, free up to 500 MB, and fix the drive. (Windows 10 / 11). No ads.</p><div class="actions"><a class="btn btn-primary" href="../revive/download.html">Download ReviveUSB</a><a class="btn btn-outline" href="../revive/index.html">Learn more</a></div></aside>
+</div></main>
+<footer class="site-footer"><div class="wrap"><nav aria-label="Footer"><a href="../revivebasket/index.html">ReviveBasket</a><a href="../launcher/index.html">Barbell Launcher</a><a href="../revive/index.html">ReviveUSB</a><a href="../chatda/index.html">Chatda</a><a href="../revivefix/index.html">ReviveFix</a><a href="../pastefit/index.html">PasteFit</a><a href="../about.html">About</a><a href="../donate.html">Donate</a><a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a><a href="../refund.html">Refunds</a><a href="../tools.html">Free tools</a><a id="contact-link" href="#" hidden>Contact</a><a rel="me" href="https://mastodon.social/@barbellsoft">Mastodon</a><a href="https://bsky.app/profile/barbellsoft.com">Bluesky</a></nav><div class="prefs"><span>Language: <a href="../blog/recover-overwritten-file-on-usb.html" lang="en" aria-current="true">English</a> · <a href="../ko/blog/recover-overwritten-file-on-usb.html" lang="ko">한국어</a> · <a href="../ja/index.html" lang="ja">日本語</a> · <a href="../zh-cn/index.html" lang="zh-CN">简体中文</a> · <a href="../zh-tw/index.html" lang="zh-TW">繁體中文</a> · <a href="../es/index.html" lang="es">Español</a> · <a href="../de/index.html" lang="de">Deutsch</a> · <a href="../fr/index.html" lang="fr">Français</a> · <a href="../pt-br/index.html" lang="pt-BR">Português (Brasil)</a> · <a href="../ru/index.html" lang="ru">Русский</a> · <a href="../vi/index.html" lang="vi">Tiếng Việt</a></span><label>Theme <select id="theme-select"><option value="auto">Default</option><option value="dark">Dark</option><option value="light">Light</option></select></label></div><p>© 2026 Barbellsoft. Provided as is, with no warranty.</p></div></footer>
+<script src="../config.js?v=69a915c9"></script>
+<script src="../site.js?v=8575d8b0"></script>
+</body>
+</html>
