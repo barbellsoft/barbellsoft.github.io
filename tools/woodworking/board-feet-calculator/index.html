@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; script-src 'nonce-6e2d29b15519cc1dbb5b61d0' 'unsafe-inline' 'unsafe-eval' 'strict-dynamic' https: http:; base-uri 'none'; form-action 'none'">
 <title>Board Feet Calculator — Lumber Cost &amp; Volume | Barbellsoft</title>
 <meta name="description" content="Board feet from thickness, width and length, with quantity, price per board foot, quarter-BF billing and cubic feet.">
 <link rel="canonical" href="https://barbellsoft.com/tools/woodworking/board-feet-calculator/">
@@ -140,6 +140,7 @@
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <meta name="theme-color" content="#1c1c1c">
 <meta name="google-adsense-account" content="ca-pub-3954424837501873">
+<script async nonce="6e2d29b15519cc1dbb5b61d0" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3954424837501873" crossorigin="anonymous"></script>
 <style>
 :root{
   --ink:#1c1c1c; --body:#3a3a3a; --muted:#6b6b6b; --line:#e6e1d8; --bg:#f9f7f3; --card:#fff;
@@ -178,9 +179,7 @@ h1{font-size:clamp(27px,4vw,38px);line-height:1.15;letter-spacing:-.022em;color:
 .lede{font-size:17.5px;line-height:1.62;color:#4a4a4a;margin:0 0 18px;max-width:70ch}
 .meta-line{font-size:13px;color:var(--muted);margin:0 0 18px;display:flex;flex-wrap:wrap;gap:6px 16px}
 .meta-line b{color:#4a4a4a;font-weight:650}
-.ad-slot{margin:24px 0;display:flex;align-items:center;justify-content:center;border:1px dashed #d9d3c8;border-radius:10px;
-  background:repeating-linear-gradient(45deg,#fcfbf9,#fcfbf9 10px,#f6f2ea 10px,#f6f2ea 20px);color:#a49c8f;
-  font-size:12px;letter-spacing:.06em;text-transform:uppercase;text-align:center;padding:8px}
+.ad-slot{margin:24px 0}.ad-slot ins{width:100%}.ad-slot:has(ins[data-ad-status="unfilled"]){display:none}
 .calc{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:22px;margin:0 0 8px}
 .calc h2{margin:0 0 2px;font-size:14px;text-transform:uppercase;letter-spacing:.09em;color:var(--brand);font-weight:750}
 .calc .sub{margin:0 0 18px;font-size:14px;color:var(--muted)}
@@ -303,18 +302,11 @@ your yard's rounding step, and the cost — for one piece or fifty.</p>
 <p class="meta-line"><span><b>Updated</b> 2026-12-08</span><span><b>Formula</b> BF = T″ × W″ × L″ ÷ 144</span>
 <span><b>Units</b> inches, feet, quarter-thickness</span></p>
 
-<!-- AdSense slot: top — paste this block in place of the placeholder div.
-     <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3954424837501873"
-          data-ad-slot="1111111111" data-ad-format="auto" data-full-width-responsive="true"></ins>
-     The page also needs <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3954424837501873" crossorigin="anonymous"></script>
-     and that host added to script-src in the CSP <meta> tag. Keep this wrapper's min-height. -->
-<div class="ad-slot" role="complementary" aria-label="Advertisement" style="min-height:100px">AdSense · article top</div>
-
 <section class="calc" id="calculator" aria-labelledby="calc-h">
   <h2 id="calc-h">Board feet and cost</h2>
   <p class="sub">Change any field and the totals follow. Length can be entered in feet or inches.</p>
   <div class="calc-grid">
-    <form class="inputs" onsubmit="return false" autocomplete="off">
+    <form class="inputs" autocomplete="off">
       <div class="row2">
         <label class="field"><span>Thickness <em>(quarter-inch stock)</em></span>
           <select id="thickPreset">
@@ -379,12 +371,7 @@ your yard's rounding step, and the cost — for one piece or fifty.</p>
   </div>
 </section>
 
-<!-- AdSense slot: mid — paste this block in place of the placeholder div.
-     <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3954424837501873"
-          data-ad-slot="2222222222" data-ad-format="auto" data-full-width-responsive="true"></ins>
-     The page also needs <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3954424837501873" crossorigin="anonymous"></script>
-     and that host added to script-src in the CSP <meta> tag. Keep this wrapper's min-height. -->
-<div class="ad-slot" role="complementary" aria-label="Advertisement" style="min-height:250px">AdSense · in-article</div>
+<div class="ad-slot" role="complementary" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3954424837501873" data-ad-slot="7699301586" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
 
 <div class="prose">
 <h2>The board foot formula</h2>
@@ -448,12 +435,7 @@ figured stock needs the upper end.</div>
 <details><summary>Why does the price per board foot differ between widths?</summary><div class="a">Wider and thicker boards come from bigger, rarer logs, so they cost more per board foot even though the arithmetic is identical. Comparing price per board foot across stock is the only way to see whether a wide board is worth its premium over gluing up two narrow ones.</div></details>
 </section>
 
-<!-- AdSense slot: bottom — paste this block in place of the placeholder div.
-     <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3954424837501873"
-          data-ad-slot="3333333333" data-ad-format="auto" data-full-width-responsive="true"></ins>
-     The page also needs <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3954424837501873" crossorigin="anonymous"></script>
-     and that host added to script-src in the CSP <meta> tag. Keep this wrapper's min-height. -->
-<div class="ad-slot" role="complementary" aria-label="Advertisement" style="min-height:250px">AdSense · article end</div>
+<div class="ad-slot" role="complementary" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3954424837501873" data-ad-slot="7699301586" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
 
 <section class="related"><h2>Related calculators</h2><ul><li><a href="/tools/woodworking/plywood-cut-list-calculator/">Plywood cut list calculator</a></li><li><a href="/tools/woodworking/wood-movement-calculator/">Wood movement calculator</a></li><li><a href="/tools/woodworking/stair-stringer-calculator/">Stair stringer calculator</a></li><li><a href="/tools/electrical/conduit-fill-calculator/">Conduit fill calculator</a></li></ul></section>
 
@@ -473,7 +455,7 @@ figured stock needs the upper end.</div>
   </nav>
   <p>© 2026 Barbellsoft. Calculators are free to use, run in your browser, and send nothing you type.</p>
 </div></footer>
-<script>
+<script nonce="6e2d29b15519cc1dbb5b61d0">
 (function(){
   /* CORE:START */
   function computeBF(i){
@@ -536,5 +518,6 @@ figured stock needs the upper end.</div>
   update();
 })();
 </script>
+<script nonce="6e2d29b15519cc1dbb5b61d0">document.querySelectorAll("form").forEach(function(f){f.addEventListener("submit",function(e){e.preventDefault()})});document.querySelectorAll("ins.adsbygoogle").forEach(function(){try{(window.adsbygoogle=window.adsbygoogle||[]).push({})}catch(e){}});</script>
 </body>
 </html>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; script-src 'nonce-31aa278e64fa05a9539cdc69' 'unsafe-inline' 'unsafe-eval' 'strict-dynamic' https: http:; base-uri 'none'; form-action 'none'">
 <title>Plywood Cut List Calculator — Sheet Yield | Barbellsoft</title>
 <meta name="description" content="Get the number of 4×8 sheets a cut list needs, with sheet-by-sheet yield, waste and a scaled cutting diagram. Saw kerf and grain direction included.">
 <link rel="canonical" href="https://barbellsoft.com/tools/woodworking/plywood-cut-list-calculator/">
@@ -140,6 +140,7 @@
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <meta name="theme-color" content="#1c1c1c">
 <meta name="google-adsense-account" content="ca-pub-3954424837501873">
+<script async nonce="31aa278e64fa05a9539cdc69" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3954424837501873" crossorigin="anonymous"></script>
 <style>
 :root{
   --ink:#1c1c1c; --body:#3a3a3a; --muted:#6b6b6b; --line:#e6e1d8; --bg:#f9f7f3; --card:#fff;
@@ -178,9 +179,7 @@ h1{font-size:clamp(27px,4vw,38px);line-height:1.15;letter-spacing:-.022em;color:
 .lede{font-size:17.5px;line-height:1.62;color:#4a4a4a;margin:0 0 18px;max-width:70ch}
 .meta-line{font-size:13px;color:var(--muted);margin:0 0 18px;display:flex;flex-wrap:wrap;gap:6px 16px}
 .meta-line b{color:#4a4a4a;font-weight:650}
-.ad-slot{margin:24px 0;display:flex;align-items:center;justify-content:center;border:1px dashed #d9d3c8;border-radius:10px;
-  background:repeating-linear-gradient(45deg,#fcfbf9,#fcfbf9 10px,#f6f2ea 10px,#f6f2ea 20px);color:#a49c8f;
-  font-size:12px;letter-spacing:.06em;text-transform:uppercase;text-align:center;padding:8px}
+.ad-slot{margin:24px 0}.ad-slot ins{width:100%}.ad-slot:has(ins[data-ad-status="unfilled"]){display:none}
 .calc{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:22px;margin:0 0 8px}
 .calc h2{margin:0 0 2px;font-size:14px;text-transform:uppercase;letter-spacing:.09em;color:var(--brand);font-weight:750}
 .calc .sub{margin:0 0 18px;font-size:14px;color:var(--muted)}
@@ -303,18 +302,11 @@ before you break down stock.</p>
 <p class="meta-line"><span><b>Updated</b> 2026-12-08</span><span><b>Method</b> Guillotine shelf packing, first-fit decreasing</span>
 <span><b>Kerf</b> 1/8 in default</span></p>
 
-<!-- AdSense slot: top — paste this block in place of the placeholder div.
-     <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3954424837501873"
-          data-ad-slot="1111111111" data-ad-format="auto" data-full-width-responsive="true"></ins>
-     The page also needs <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3954424837501873" crossorigin="anonymous"></script>
-     and that host added to script-src in the CSP <meta> tag. Keep this wrapper's min-height. -->
-<div class="ad-slot" role="complementary" aria-label="Advertisement" style="min-height:100px">AdSense · article top</div>
-
 <section class="calc" id="calculator" aria-labelledby="calc-h">
   <h2 id="calc-h">Sheet count and layout</h2>
   <p class="sub">Parts are placed largest first, shelf by shelf across the sheet. Everything updates as you type.</p>
   <div class="calc-grid">
-    <form class="inputs" onsubmit="return false" autocomplete="off">
+    <form class="inputs" autocomplete="off">
       <div class="row2">
         <label class="field"><span>Sheet size</span>
           <select id="sheetPreset">
@@ -370,12 +362,7 @@ before you break down stock.</p>
   <div id="boards" class="sheets" style="margin-top:24px"></div>
 </section>
 
-<!-- AdSense slot: mid — paste this block in place of the placeholder div.
-     <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3954424837501873"
-          data-ad-slot="2222222222" data-ad-format="auto" data-full-width-responsive="true"></ins>
-     The page also needs <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3954424837501873" crossorigin="anonymous"></script>
-     and that host added to script-src in the CSP <meta> tag. Keep this wrapper's min-height. -->
-<div class="ad-slot" role="complementary" aria-label="Advertisement" style="min-height:250px">AdSense · in-article</div>
+<div class="ad-slot" role="complementary" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3954424837501873" data-ad-slot="7699301586" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
 
 <div class="prose">
 <h2>How the estimate works</h2>
@@ -442,12 +429,7 @@ packing here already includes kerf, but not a bad face, a mis-set fence or a par
 <details><summary>Should I add a spare sheet?</summary><div class="a">For anything over about six sheets, yes. This estimate includes kerf but not a bad face, a mis-set fence or a part cut short, and a missing sheet in the middle of a kitchen install costs a day rather than the price of the sheet.</div></details>
 </section>
 
-<!-- AdSense slot: bottom — paste this block in place of the placeholder div.
-     <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3954424837501873"
-          data-ad-slot="3333333333" data-ad-format="auto" data-full-width-responsive="true"></ins>
-     The page also needs <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3954424837501873" crossorigin="anonymous"></script>
-     and that host added to script-src in the CSP <meta> tag. Keep this wrapper's min-height. -->
-<div class="ad-slot" role="complementary" aria-label="Advertisement" style="min-height:250px">AdSense · article end</div>
+<div class="ad-slot" role="complementary" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3954424837501873" data-ad-slot="7699301586" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
 
 <section class="related"><h2>Related calculators</h2><ul><li><a href="/tools/woodworking/board-feet-calculator/">Board feet calculator</a></li><li><a href="/tools/woodworking/cabinet-door-hinge-calculator/">Cabinet door &amp; hinge calculator</a></li><li><a href="/tools/woodworking/wood-movement-calculator/">Wood movement calculator</a></li><li><a href="/tools/woodworking/stair-stringer-calculator/">Stair stringer calculator</a></li></ul></section>
 
@@ -467,7 +449,7 @@ packing here already includes kerf, but not a bad face, a mis-set fence or a par
   </nav>
   <p>© 2026 Barbellsoft. Calculators are free to use, run in your browser, and send nothing you type.</p>
 </div></footer>
-<script>
+<script nonce="31aa278e64fa05a9539cdc69">
 (function(){
   /* CORE:START */
   function expandParts(parts){
@@ -673,5 +655,6 @@ packing here already includes kerf, but not a bad face, a mis-set fence or a par
   update();
 })();
 </script>
+<script nonce="31aa278e64fa05a9539cdc69">document.querySelectorAll("form").forEach(function(f){f.addEventListener("submit",function(e){e.preventDefault()})});document.querySelectorAll("ins.adsbygoogle").forEach(function(){try{(window.adsbygoogle=window.adsbygoogle||[]).push({})}catch(e){}});</script>
 </body>
 </html>

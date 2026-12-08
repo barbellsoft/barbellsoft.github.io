@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; script-src 'nonce-7fbcf75adc86c1a6e15a56db' 'unsafe-inline' 'unsafe-eval' 'strict-dynamic' https: http:; base-uri 'none'; form-action 'none'">
 <title>Conduit Fill Calculator (NEC Chapter 9) | Barbellsoft</title>
 <meta name="description" content="Check conduit fill against NEC Chapter 9 for EMT, PVC, RMC and FMC: 40%, 53% and 31% limits, mixed conductor sizes, THHN, XHHW and THW.">
 <link rel="canonical" href="https://barbellsoft.com/tools/electrical/conduit-fill-calculator/">
@@ -140,6 +140,7 @@
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <meta name="theme-color" content="#1c1c1c">
 <meta name="google-adsense-account" content="ca-pub-3954424837501873">
+<script async nonce="7fbcf75adc86c1a6e15a56db" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3954424837501873" crossorigin="anonymous"></script>
 <style>
 :root{
   --ink:#1c1c1c; --body:#3a3a3a; --muted:#6b6b6b; --line:#e6e1d8; --bg:#f9f7f3; --card:#fff;
@@ -178,9 +179,7 @@ h1{font-size:clamp(27px,4vw,38px);line-height:1.15;letter-spacing:-.022em;color:
 .lede{font-size:17.5px;line-height:1.62;color:#4a4a4a;margin:0 0 18px;max-width:70ch}
 .meta-line{font-size:13px;color:var(--muted);margin:0 0 18px;display:flex;flex-wrap:wrap;gap:6px 16px}
 .meta-line b{color:#4a4a4a;font-weight:650}
-.ad-slot{margin:24px 0;display:flex;align-items:center;justify-content:center;border:1px dashed #d9d3c8;border-radius:10px;
-  background:repeating-linear-gradient(45deg,#fcfbf9,#fcfbf9 10px,#f6f2ea 10px,#f6f2ea 20px);color:#a49c8f;
-  font-size:12px;letter-spacing:.06em;text-transform:uppercase;text-align:center;padding:8px}
+.ad-slot{margin:24px 0}.ad-slot ins{width:100%}.ad-slot:has(ins[data-ad-status="unfilled"]){display:none}
 .calc{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:22px;margin:0 0 8px}
 .calc h2{margin:0 0 2px;font-size:14px;text-transform:uppercase;letter-spacing:.09em;color:var(--brand);font-weight:750}
 .calc .sub{margin:0 0 18px;font-size:14px;color:var(--muted)}
@@ -303,18 +302,11 @@ type, counts mixed sizes and tells you the smallest trade size that passes.</p>
 <p class="meta-line"><span><b>Updated</b> 2026-12-08</span><span><b>Standard</b> NEC Chapter 9, Tables 1, 4 &amp; 5</span>
 <span><b>Raceways</b> EMT, PVC 40/80, RMC, FMC</span><span><b>Insulation</b> THHN/THWN-2, XHHW, THW</span></p>
 
-<!-- AdSense slot: top — paste this block in place of the placeholder div.
-     <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3954424837501873"
-          data-ad-slot="1111111111" data-ad-format="auto" data-full-width-responsive="true"></ins>
-     The page also needs <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3954424837501873" crossorigin="anonymous"></script>
-     and that host added to script-src in the CSP <meta> tag. Keep this wrapper's min-height. -->
-<div class="ad-slot" role="complementary" aria-label="Advertisement" style="min-height:100px">AdSense · article top</div>
-
 <section class="calc" id="calculator" aria-labelledby="calc-h">
   <h2 id="calc-h">Raceway fill check</h2>
   <p class="sub">Choose the raceway, then list the conductors. Everything recalculates on every keystroke — there is no submit button.</p>
   <div class="calc-grid">
-    <form class="inputs" onsubmit="return false" autocomplete="off">
+    <form class="inputs" autocomplete="off">
       <div class="row2">
         <label class="field"><span>Raceway type</span>
           <select id="raceway">
@@ -373,12 +365,7 @@ type, counts mixed sizes and tells you the smallest trade size that passes.</p>
   </div>
 </section>
 
-<!-- AdSense slot: mid — paste this block in place of the placeholder div.
-     <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3954424837501873"
-          data-ad-slot="2222222222" data-ad-format="auto" data-full-width-responsive="true"></ins>
-     The page also needs <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3954424837501873" crossorigin="anonymous"></script>
-     and that host added to script-src in the CSP <meta> tag. Keep this wrapper's min-height. -->
-<div class="ad-slot" role="complementary" aria-label="Advertisement" style="min-height:250px">AdSense · in-article</div>
+<div class="ad-slot" role="complementary" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3954424837501873" data-ad-slot="7699301586" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
 
 <div class="prose">
 <h2>How the fill calculation works</h2>
@@ -481,12 +468,7 @@ manufacturer. The authority having jurisdiction governs.</div>
 <details><summary>Why is there a warning about jam ratio?</summary><div class="a">When three conductors are pulled together into a raceway whose inside diameter divided by the conductor outside diameter lands between 2.8 and 3.2, the conductors can wedge side by side and jam. Fill percentage alone will not show it; the usual remedy is one trade size up.</div></details>
 </section>
 
-<!-- AdSense slot: bottom — paste this block in place of the placeholder div.
-     <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3954424837501873"
-          data-ad-slot="3333333333" data-ad-format="auto" data-full-width-responsive="true"></ins>
-     The page also needs <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3954424837501873" crossorigin="anonymous"></script>
-     and that host added to script-src in the CSP <meta> tag. Keep this wrapper's min-height. -->
-<div class="ad-slot" role="complementary" aria-label="Advertisement" style="min-height:250px">AdSense · article end</div>
+<div class="ad-slot" role="complementary" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3954424837501873" data-ad-slot="7699301586" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
 
 <section class="related"><h2>Related calculators</h2><ul><li><a href="/tools/electrical/wire-size-voltage-drop-calculator/">Wire size &amp; voltage drop calculator</a></li><li><a href="/tools/electrical/breaker-wire-size-calculator/">Breaker &amp; wire size calculator</a></li><li><a href="/tools/electrical/duct-sizing-calculator/">Duct size calculator</a></li><li><a href="/tools/woodworking/board-feet-calculator/">Board feet calculator</a></li></ul></section>
 
@@ -506,7 +488,7 @@ manufacturer. The authority having jurisdiction governs.</div>
   </nav>
   <p>© 2026 Barbellsoft. Calculators are free to use, run in your browser, and send nothing you type.</p>
 </div></footer>
-<script>
+<script nonce="7fbcf75adc86c1a6e15a56db">
 (function(){
   /* CORE:START */
   var SIZES=['14','12','10','8','6','4','3','2','1','1/0','2/0','3/0','4/0','250','300','350','400','500'];
@@ -642,5 +624,6 @@ manufacturer. The authority having jurisdiction governs.</div>
   update();
 })();
 </script>
+<script nonce="7fbcf75adc86c1a6e15a56db">document.querySelectorAll("form").forEach(function(f){f.addEventListener("submit",function(e){e.preventDefault()})});document.querySelectorAll("ins.adsbygoogle").forEach(function(){try{(window.adsbygoogle=window.adsbygoogle||[]).push({})}catch(e){}});</script>
 </body>
 </html>
