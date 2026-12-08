@@ -1,0 +1,696 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Cabinet Door &amp; Hinge Calculator — Overlay | Barbellsoft</title>
+<meta name="description" content="Cabinet door sizes from the opening and 35 mm cup hinge placement: overlay, boring distance, plate height, cup centres, hinge count and minimum gap.">
+<link rel="canonical" href="https://barbellsoft.com/tools/woodworking/cabinet-door-hinge-calculator/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Barbellsoft">
+<meta property="og:title" content="Cabinet Door &amp; Hinge Calculator — Overlay | Barbellsoft">
+<meta property="og:description" content="Cabinet door sizes from the opening and 35 mm cup hinge placement: overlay, boring distance, plate height, cup centres, hinge count and minimum gap.">
+<meta property="og:url" content="https://barbellsoft.com/tools/woodworking/cabinet-door-hinge-calculator/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Cabinet Door &amp; Hinge Calculator — Overlay | Barbellsoft">
+<meta name="twitter:description" content="Cabinet door sizes from the opening and 35 mm cup hinge placement: overlay, boring distance, plate height, cup centres, hinge count and minimum gap.">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "@id": "https://barbellsoft.com/tools/woodworking/cabinet-door-hinge-calculator/#app",
+   "name": "Cabinet Door & Hinge Calculator",
+   "url": "https://barbellsoft.com/tools/woodworking/cabinet-door-hinge-calculator/",
+   "description": "Cabinet door sizes from the opening (single, pair, overlay or inset) plus 35 mm cup hinge overlay, boring distance, plate height, cup centres and hinge count.",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any (web browser)",
+   "browserRequirements": "Requires JavaScript",
+   "inLanguage": "en",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://barbellsoft.com/#org",
+    "name": "Barbellsoft",
+    "url": "https://barbellsoft.com/"
+   },
+   "dateModified": "2026-12-08",
+   "featureList": [
+    "Overlay, half overlay and inset doors",
+    "Pair gap and each leaf size",
+    "Blum overlay formula with plate and boring distance",
+    "Cup centre and hinge positions",
+    "Minimum reveal by door thickness"
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How much bigger than the opening should a cabinet door be?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For a full overlay door, the opening plus twice the overlay on each side — typically 1/2 in per side, so a 24 in opening gets a 25 in door. For a pair, each door is half of that total minus the gap: (25 − 0.125) ÷ 2 = 12 7/16 in. Inset doors are the opposite: opening minus twice the reveal."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the overlay on a standard Blum hinge?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The hinge does not have an overlay; the combination does. Overlay = fixed distance (11 mm for a full-overlay CLIP top 110°) + boring distance (3–7 mm) − plate height (0, 3, 4.5, 6 or 9 mm). With a 5 mm bore on a 0 mm plate the door covers 16 mm (5/8 in); with the same bore on a 3 mm plate, 13 mm."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where does the 35 mm cup go on the door?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Cup centre = boring distance + 17.5 mm from the door edge, so the usual 5 mm boring distance puts it 22.5 mm (7/8 in) in. Bore 35 mm diameter and at least 13 mm deep, with the dowel holes 45 mm apart and 9.5 mm behind the cup centre. Those are Blum's numbers; Hettich uses a 52 mm screw pattern, so match the bore to the hinge you will fit."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many hinges does a cabinet door need?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Two up to about 40 in of height, three to 60 in, four to 80 in and five above that, with weight deciding as well — roughly 15 lb per hinge on a small door, more on a heavy one. Blum also requires the distance between the top and bottom hinge to be greater than the door width so the door hangs flat."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How big a gap do I need between two doors?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on door thickness and boring distance, not on taste alone. At a 5 mm bore, Blum's minimum reveal is 0.9 mm for a 19 mm door, 1.7 mm at 22 mm and 2.4 mm at 24 mm. A 1/8 in (3.2 mm) gap clears all of those and hides the inevitable 1 mm of adjustment."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why do my doors show the cabinet edge when closed?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Either the overlay is smaller than the side panel thickness, or the plate is taller than the arithmetic assumed. A 16 mm overlay on a 19 mm panel leaves 3 mm of panel showing, which is normal — but if it is showing more than the drawing, check the plate first: one plate step is 3 mm of overlay on every door."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use this for drawer fronts?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Partly. Drawer fronts use the same overlay arithmetic (opening + 2 × overlay, minus gaps between stacked fronts), but the hardware is a slide, not a hinge, and the box has to fit inside the opening: side-mount slides take about 1/2 in per side, under-mount slides need the box width to be the opening minus 42 mm. Size the box from the slide, then the front from the opening."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://barbellsoft.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Tools",
+     "item": "https://barbellsoft.com/tools/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Woodworking &amp; Interiors",
+     "item": "https://barbellsoft.com/tools/woodworking/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Cabinet door &amp; hinge calculator"
+    }
+   ]
+  }
+ ]
+}</script>
+<meta name="fediverse:creator" content="@barbellsoft@mastodon.social">
+<link rel="icon" href="/img/barbellsoft.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<meta name="theme-color" content="#1c1c1c">
+<meta name="google-adsense-account" content="ca-pub-3954424837501873">
+<style>
+:root{
+  --ink:#1c1c1c; --body:#3a3a3a; --muted:#6b6b6b; --line:#e6e1d8; --bg:#f9f7f3; --card:#fff;
+  --brand:#c42f09; --brand-dk:#a82708; --brand-soft:#fbeee9;
+  --ok:#0b6b3a; --okbg:#eaf7ef; --bad:#b42318; --badbg:#fef3f2; --warn:#b54708; --warnbg:#fffaeb;
+  --r:12px; --shadow:0 1px 2px rgba(28,28,28,.05),0 18px 40px -30px rgba(28,28,28,.35);
+  --font:system-ui,-apple-system,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",Roboto,Arial,sans-serif;
+  --mono:ui-monospace,"SF Mono","Cascadia Mono",Consolas,monospace;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--body);font:16px/1.65 var(--font)}
+img{max-width:100%;height:auto}
+a{color:var(--brand);text-underline-offset:3px}
+a:hover{color:var(--brand-dk)}
+:focus-visible{outline:3px solid rgba(196,47,9,.45);outline-offset:2px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 12px;border-radius:6px;z-index:10}
+.skip:focus{left:8px;color:#fff}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+.narrow{max-width:820px}
+.site-header{background:var(--card);border-bottom:1px solid var(--line)}
+.site-header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 24px;padding-top:10px;padding-bottom:10px}
+.brand{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:20px;color:var(--ink);text-decoration:none;letter-spacing:-.02em}
+.brand em{font-style:normal;color:#e8380d}
+.brand span.sub{font-weight:600;color:var(--muted);font-size:15px;letter-spacing:0}
+.nav{display:flex;flex-wrap:wrap;gap:2px 18px}
+.nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:6px 0;border-bottom:2px solid transparent}
+.nav a:hover{color:var(--brand)}
+.nav a[aria-current="page"]{border-bottom-color:#e8380d}
+main{padding:20px 0 56px}
+.crumbs{font-size:13px;color:var(--muted);padding:6px 0 14px}
+.crumbs a{color:var(--muted);text-decoration:none}
+.crumbs a:hover{color:var(--brand)}
+.crumbs span[aria-current]{color:#4a4a4a}
+h1{font-size:clamp(27px,4vw,38px);line-height:1.15;letter-spacing:-.022em;color:var(--ink);margin:.2em 0 .3em;font-weight:780}
+.lede{font-size:17.5px;line-height:1.62;color:#4a4a4a;margin:0 0 18px;max-width:70ch}
+.meta-line{font-size:13px;color:var(--muted);margin:0 0 18px;display:flex;flex-wrap:wrap;gap:6px 16px}
+.meta-line b{color:#4a4a4a;font-weight:650}
+.ad-slot{margin:24px 0;display:flex;align-items:center;justify-content:center;border:1px dashed #d9d3c8;border-radius:10px;
+  background:repeating-linear-gradient(45deg,#fcfbf9,#fcfbf9 10px,#f6f2ea 10px,#f6f2ea 20px);color:#a49c8f;
+  font-size:12px;letter-spacing:.06em;text-transform:uppercase;text-align:center;padding:8px}
+.calc{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:22px;margin:0 0 8px}
+.calc h2{margin:0 0 2px;font-size:14px;text-transform:uppercase;letter-spacing:.09em;color:var(--brand);font-weight:750}
+.calc .sub{margin:0 0 18px;font-size:14px;color:var(--muted)}
+.calc-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:26px;align-items:start}
+@media(max-width:880px){.calc-grid{grid-template-columns:1fr}}
+.field{display:block;margin-bottom:14px}
+.field>span{display:block;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#6b6b6b;margin-bottom:6px}
+.field>span em{font-style:normal;text-transform:none;letter-spacing:0;color:#9a9285;font-weight:500}
+input,select,button{font:inherit;color:var(--ink)}
+input[type=number],input[type=text],select{width:100%;min-height:42px;padding:9px 12px;border:1px solid #d6d0c5;border-radius:9px;background:#fff;transition:border-color .12s,box-shadow .12s}
+input[type=number]:focus,input[type=text]:focus,select:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(196,47,9,.13)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+@media(max-width:520px){.row2,.row3{grid-template-columns:1fr}}
+.hint{font-size:12.5px;color:#9a9285;margin:6px 0 0}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border-radius:9999px;border:1px solid #d6d0c5;background:#fff;
+  font-size:14px;font-weight:650;cursor:pointer;color:#3a3a3a;min-height:38px}
+.btn:hover{background:#f6f2ea}
+.btn.primary{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.primary:hover{background:var(--brand-dk)}
+.btn.icon{padding:6px;width:34px;height:34px;min-height:34px;justify-content:center;color:#9a9285;background:transparent;border-color:transparent}
+.btn.icon:hover{background:var(--badbg);color:var(--bad)}
+.btn.small{padding:6px 12px;font-size:13px;min-height:34px}
+.result{background:#fcfbf9;border:1px solid var(--line);border-radius:12px;padding:18px}
+@media(min-width:881px){.result{position:sticky;top:16px}}
+.result .label{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#9a9285;margin:0 0 4px}
+.big{font-size:clamp(27px,3.6vw,34px);font-weight:760;letter-spacing:-.025em;color:var(--ink);line-height:1.12;margin:0 0 2px}
+.big small{font-size:15px;font-weight:600;color:var(--muted);letter-spacing:0}
+.badge{display:inline-flex;align-items:center;gap:6px;padding:4px 11px;border-radius:9999px;font-size:12.5px;font-weight:700}
+.badge.ok{background:var(--okbg);color:var(--ok)}
+.badge.bad{background:var(--badbg);color:var(--bad)}
+.badge.neutral{background:#f0ece3;color:#5a5a5a}
+.result>.badge{margin:2px 0 12px}
+.kv{display:flex;justify-content:space-between;gap:14px;padding:7px 0;border-bottom:1px dashed #e6e1d8;font-size:14px}
+.kv:last-child{border-bottom:0}
+.kv span:first-child{color:#6b6b6b}
+.kv span:last-child{font-weight:650;color:var(--ink);text-align:right;font-variant-numeric:tabular-nums}
+.msg{margin:12px 0 0;padding:10px 12px;border-radius:9px;font-size:14px;line-height:1.55}
+.msg.ok{background:var(--okbg);color:#07502c}
+.msg.bad{background:var(--badbg);color:#912018}
+.msg.info{background:#f4f7fb;color:#33507a}
+.msg.warn{background:var(--warnbg);color:#7a4a06}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.prose{max-width:none}
+.prose h2{font-size:22px;line-height:1.25;color:var(--ink);letter-spacing:-.01em;margin:2em 0 .5em;font-weight:740}
+.prose h3{font-size:17px;color:var(--ink);margin:1.5em 0 .35em;font-weight:700}
+.prose p{margin:0 0 1em}
+.prose ul,.prose ol{margin:0 0 1em;padding-left:1.25em}
+.prose li{margin:.3em 0}
+.prose code{font:13.5px/1.45 var(--mono);background:#f0ece3;padding:1px 5px;border-radius:4px}
+.formula{background:#fcfbf9;border:1px solid var(--line);border-radius:9px;padding:13px 15px;margin:0 0 1em;
+  font-family:var(--mono);font-size:13.8px;line-height:1.75;overflow-x:auto;color:#1c1c1c;white-space:pre-wrap}
+.table-wrap{overflow-x:auto;margin:0 0 1.2em;border:1px solid var(--line);border-radius:10px;background:#fff}
+table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{background:#f4f0e8;font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:#5a5a5a;font-weight:700}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover td{background:#fcfbf9}
+td.num,th.num{text-align:right}
+.note{background:var(--warnbg);border-left:3px solid #f79009;border-radius:8px;padding:12px 14px;margin:0 0 1.2em;font-size:14.5px}
+.note b{color:#93370d}
+.note.blue{background:#f4f7fb;border-left-color:#6b8fb8}
+.note.blue b{color:#33507a}
+.next{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--brand);border-radius:10px;padding:13px 16px;margin:1.8em 0 0;font-size:15px}
+.next b{color:var(--ink)}
+figure{margin:0 0 1.4em}
+figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+.sheets{display:grid;gap:14px;margin:0 0 1.2em}
+.sheet-card{border:1px solid var(--line);background:#fff;border-radius:10px;padding:12px}
+.sheet-card .cap{display:flex;justify-content:space-between;font-size:13px;font-weight:650;color:#5a5a5a;margin-bottom:8px}
+.sheet-card svg{display:block;width:100%;height:auto;background:#fff;border-radius:6px}
+.faq{margin:2.2em 0 0}
+.faq h2{font-size:22px;color:var(--ink);letter-spacing:-.01em;margin:0 0 .6em;font-weight:740}
+details{border-bottom:1px solid var(--line);padding:12px 0}
+details[open]{padding-bottom:14px}
+summary{cursor:pointer;font-weight:680;color:var(--ink);font-size:16px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-weight:500;font-size:19px;line-height:1}
+details[open] summary::after{content:"–"}
+details .a{margin:10px 0 0;font-size:15px;color:#4a4a4a}
+.related{margin:2.4em 0 0;padding:18px 20px;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.related h2{font-size:15px;text-transform:uppercase;letter-spacing:.07em;color:#6b6b6b;margin:0 0 12px;font-weight:750}
+.related ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 20px;font-size:15px}
+@media(max-width:620px){.related ul{grid-template-columns:1fr}}
+.related a{font-weight:600;text-decoration:none}
+.related a:hover{text-decoration:underline}
+.related .soon{color:#a49c8f}
+.card-list{list-style:none;margin:0 0 1.4em;padding:0;display:grid;gap:12px}
+.card-list li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.card-list a{font-weight:680;text-decoration:none;font-size:17px}
+.card-list a:hover{text-decoration:underline}
+.card-list p{margin:4px 0 0;font-size:14.5px;color:#5a5a5a}
+.foot-note{font-size:13px;color:var(--muted);border-top:1px solid var(--line);margin:2.4em 0 0;padding-top:14px}
+.site-footer{border-top:1px solid var(--line);background:var(--card);padding:22px 0 34px;font-size:14px;color:var(--muted)}
+.site-footer nav{display:flex;flex-wrap:wrap;gap:4px 16px;margin-bottom:10px}
+.site-footer nav a{color:#3a3a3a}
+.site-footer p{margin:0;font-size:13px}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media print{.ad-slot,.nav,.site-footer,.crumbs,.skip{display:none}.calc .result{position:static}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+  <a class="brand" href="/"><img src="/img/barbellsoft.svg" alt="" width="28" height="28"><span>Barbell<em>soft</em> <span class="sub">Tools</span></span></a>
+  <nav class="nav" aria-label="Main">
+    <a href="/tools/">All tools</a>
+    <a aria-current="page" href="/tools/woodworking/">Woodworking &amp; Interiors</a>
+    <a href="/">barbellsoft.com</a>
+  </nav>
+</div></header>
+<main id="main"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/tools/">Tools</a> <span aria-hidden="true">/</span> <a href="/tools/woodworking/">Woodworking &amp; Interiors</a> <span aria-hidden="true">/</span> <span aria-current="page">Cabinet door &amp; hinge calculator</span></nav>
+<article class="narrow">
+
+<h1>Cabinet Door &amp; Hinge Calculator</h1>
+<p class="lede">Two numbers decide a cabinet door: how much it overlaps the cabinet, and where the hinge cup sits in
+the back of it. Put in the opening and the overlay and this returns the leaf size — including each door of a pair —
+then takes the 35&nbsp;mm cup hinge from the overlay back to a boring distance and a mounting plate, and places the
+hinges.</p>
+<p class="meta-line"><span><b>Updated</b> 2026-12-08</span><span><b>Hardware</b> 35 mm cup hinges (Blum / Hettich pattern)</span>
+<span><b>Formula</b> overlay = fixed distance + boring − plate height</span></p>
+
+<!-- AdSense slot: top — paste this block in place of the placeholder div.
+     <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3954424837501873"
+          data-ad-slot="1111111111" data-ad-format="auto" data-full-width-responsive="true"></ins>
+     The page also needs <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3954424837501873" crossorigin="anonymous"></script>
+     and that host added to script-src in the CSP <meta> tag. Keep this wrapper's min-height. -->
+<div class="ad-slot" role="complementary" aria-label="Advertisement" style="min-height:100px">AdSense · article top</div>
+
+<section class="calc" id="calculator" aria-labelledby="calc-h">
+  <h2 id="calc-h">Door size and hinge layout</h2>
+  <p class="sub">Measure the opening between the cabinet sides — not the outside of the box. Change any field and both
+    the door and the hinge numbers follow.</p>
+  <div class="calc-grid">
+    <form class="inputs" onsubmit="return false" autocomplete="off">
+      <div class="row2">
+        <label class="field"><span>Opening width <em>(in)</em></span>
+          <input id="ow" type="number" inputmode="decimal" min="4" step="0.0625" value="24">
+        </label>
+        <label class="field"><span>Opening height <em>(in)</em></span>
+          <input id="oh" type="number" inputmode="decimal" min="4" step="0.0625" value="30">
+        </label>
+      </div>
+      <div class="row2">
+        <label class="field"><span>Door style</span>
+          <select id="style">
+            <option value="full" selected>Full overlay — frameless</option>
+            <option value="face">Full overlay — face frame</option>
+            <option value="half">Half overlay — pair on a shared panel</option>
+            <option value="inset">Inset — door sits inside the opening</option>
+          </select>
+        </label>
+        <label class="field"><span>Doors on this opening</span>
+          <select id="leaves">
+            <option value="1" selected>One door</option>
+            <option value="2">Two doors (pair)</option>
+          </select>
+        </label>
+      </div>
+      <div class="row2">
+        <label class="field"><span id="ovLabel">Overlay per side <em>(in)</em></span>
+          <input id="overlay" type="number" inputmode="decimal" min="0" max="1.5" step="0.0625" value="0.5">
+        </label>
+        <label class="field"><span>Gap between a pair <em>(in)</em></span>
+          <input id="pairgap" type="number" inputmode="decimal" min="0" max="0.5" step="0.0625" value="0.125">
+        </label>
+      </div>
+      <div class="row3">
+        <label class="field"><span>Door thickness <em>(in)</em></span>
+          <input id="thick" type="number" inputmode="decimal" min="0.5" max="1.25" step="0.0625" value="0.75">
+        </label>
+        <label class="field"><span>Cup boring distance <em>(mm)</em></span>
+          <input id="bore" type="number" inputmode="decimal" min="3" max="7" step="0.5" value="5">
+        </label>
+        <label class="field"><span>Mounting plate <em>(mm)</em></span>
+          <select id="plate">
+            <option value="0" selected>0 mm — straight</option>
+            <option value="3">3 mm</option>
+            <option value="4.5">4.5 mm</option>
+            <option value="6">6 mm</option>
+            <option value="9">9 mm</option>
+          </select>
+        </label>
+      </div>
+      <label class="field"><span>Hinge inset from the door end <em>(in)</em></span>
+        <input id="endinset" type="number" inputmode="decimal" min="2" max="8" step="0.25" value="3.5">
+      </label>
+      <p class="hint">The boring distance is the gap from the door edge to the edge of the 35 mm cup; Blum's range is 3 to
+        7 mm and 5 mm is the usual shop setting. The overlay the hinge delivers is fixed distance + boring distance −
+        plate height.</p>
+    </form>
+
+    <div class="result">
+      <p class="label">Door size</p>
+      <p class="big" id="doorOut" aria-live="polite">—</p>
+      <div id="verdict" class="badge neutral">Enter the opening</div>
+      <div class="kv"><span>Each door</span><span id="kLeaf">—</span></div>
+      <div class="kv"><span>Coverage across the opening</span><span id="kCover">—</span></div>
+      <div class="kv"><span>Overlay the hinge gives</span><span id="kOL">—</span></div>
+      <div class="kv"><span>Plate needed for your overlay</span><span id="kPlate">—</span></div>
+      <div class="kv"><span>Cup centre from the door edge</span><span id="kCup">—</span></div>
+      <div class="kv"><span>Hinges per door</span><span id="kCount">—</span></div>
+      <div class="kv"><span>Cup centres from the door ends</span><span id="kPos">—</span></div>
+      <div class="kv"><span>Minimum gap at this thickness</span><span id="kGap">—</span></div>
+      <div class="msg info" id="msg">Enter the opening to size the doors and place the hinges.</div>
+    </div>
+  </div>
+</section>
+
+<!-- AdSense slot: mid — paste this block in place of the placeholder div.
+     <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3954424837501873"
+          data-ad-slot="2222222222" data-ad-format="auto" data-full-width-responsive="true"></ins>
+     The page also needs <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3954424837501873" crossorigin="anonymous"></script>
+     and that host added to script-src in the CSP <meta> tag. Keep this wrapper's min-height. -->
+<div class="ad-slot" role="complementary" aria-label="Advertisement" style="min-height:250px">AdSense · in-article</div>
+
+<div class="prose">
+<h2>Door size from the opening</h2>
+<p>An overlay door is larger than the opening it covers; an inset door is smaller. The pair case is where most mistakes
+happen, because each door of a pair carries only half of the total coverage minus the gap between them.</p>
+<div class="formula">Single door, overlay:    w = opening + 2 × overlay
+Single door, inset:      w = opening − 2 × reveal
+
+Pair, overlay:           total = opening + 2 × overlay
+                         each  = (total − pair gap) ÷ 2
+Height:                  h = opening height + top overlay + bottom overlay
+                         (inset: opening height − 2 × reveal)</div>
+<p>Nothing in that arithmetic knows about the hinge; the door size follows from how it is meant to look. What the hinge
+has to do is deliver the overlay you drew.</p>
+
+<h2>Overlay, boring distance and plate height</h2>
+<p>On a 35&nbsp;mm cup hinge the three numbers are locked together by one formula, printed in Blum's own literature:</p>
+<div class="formula">overlay = fixed distance + boring distance − plate height</div>
+<p>The <em>fixed distance</em> is how far the cup covers the cabinet side with a 0&nbsp;mm plate — 11&nbsp;mm for a full
+overlay CLIP top 110°, 1.5&nbsp;mm for the half-overlay version. The <em>boring distance</em> runs from the door edge to
+the cup edge (3–7&nbsp;mm). The cup centre sits at boring distance + 17.5&nbsp;mm, so the common 5&nbsp;mm bore puts it
+22.5&nbsp;mm — 7/8&nbsp;in — from the door edge.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Plate height</th><th>B = 3</th><th>B = 4</th><th>B = 5</th><th>B = 6</th><th>B = 7</th></tr></thead>
+<tbody>
+<tr><td>0 mm</td><td class="num">14</td><td class="num">15</td><td class="num">16</td><td class="num">17</td><td class="num">18</td></tr>
+<tr><td>3 mm</td><td class="num">11</td><td class="num">12</td><td class="num">13</td><td class="num">14</td><td class="num">15</td></tr>
+<tr><td>4.5 mm</td><td class="num">9.5</td><td class="num">10.5</td><td class="num">11.5</td><td class="num">12.5</td><td class="num">13.5</td></tr>
+<tr><td>6 mm</td><td class="num">8</td><td class="num">9</td><td class="num">10</td><td class="num">11</td><td class="num">12</td></tr>
+<tr><td>9 mm</td><td class="num">5</td><td class="num">6</td><td class="num">7</td><td class="num">8</td><td class="num">9</td></tr>
+</tbody></table></div>
+<p class="hint" style="margin-top:-6px">Overlay in millimetres, Blum CLIP top BLUMOTION 110° full overlay (fixed distance
+11 mm). Check any cell against the formula: 11 + 5 − 3 = 13.</p>
+
+<h2>Worked example: a frameless 24 × 30 opening, full overlay</h2>
+<div class="formula">Opening 24 × 30 in, full overlay 1/2 in, one door:
+  width  = 24 + 2 × 0.5 = 25 in
+  height = 30 + 2 × 0.5 = 31 in
+
+The same opening as a pair with a 1/8 in gap:
+  total  = 24 + 2 × 0.5 = 25 in
+  each   = (25 − 0.125) ÷ 2 = 12.4375 in  → 12 7/16 in
+
+Hinge: overlay 1/2 in = 12.7 mm, B = 5 mm, plate 3 mm:
+  11 + 5 − 3 = 13 mm of overlay — 0.3 mm more than drawn, well inside adjustment
+Cup centre = 5 + 17.5 = 22.5 mm (7/8 in) from the door edge
+2 hinges, cup centres 3.5 in from the top and bottom edges</div>
+<p>The 0&nbsp;mm plate would have given 16&nbsp;mm of overlay (5/8&nbsp;in) — a door 1/8&nbsp;in wider on each side. Which
+is why the plate, not the door, is the last thing to specify: pick the plate after the overlay is drawn, and the doors
+stay as designed.</p>
+
+<h2>Placement and hardware notes</h2>
+<ul>
+  <li><strong>The opening is the reference.</strong> Measure between the cabinet sides and from the inside of the top
+      to the inside of the bottom; a face-frame cabinet's opening is smaller than its outside, and a frameless one is
+      exactly the box.</li>
+  <li><strong>Two hinges minimum, and the span matters.</strong> Blum's guide runs 2 hinges to about 40&nbsp;in of door
+      height, 3 to 60&nbsp;in, 4 to 80&nbsp;in and 5 above that — and the distance between the top and bottom hinge should
+      be greater than the door width, or the door will not hang flat. Weight decides as much as height: a 30&nbsp;in solid
+      oak door is not the same load as a 30&nbsp;in MDF one.</li>
+  <li><strong>The gap depends on thickness.</strong> A thicker door needs more clearance to swing: at B = 5, Blum's
+      minimum reveal is 0.9&nbsp;mm for a 19&nbsp;mm door and 2.4&nbsp;mm at 24&nbsp;mm. If your pair gap is smaller than
+      the table value, the doors will rub before they are fully open.</li>
+  <li><strong>The cup bore is 35&nbsp;mm and 13&nbsp;mm deep</strong>, with Ø8&nbsp;mm dowel holes 45&nbsp;mm apart and
+      9.5&nbsp;mm behind the cup centre. A 16&nbsp;mm door leaves only 3&nbsp;mm behind the cup — check the hinge's
+      cup depth before boring thin doors.</li>
+  <li><strong>Plates are the adjustment.</strong> Standard plates step in 3&nbsp;mm increments, and 1.5&nbsp;mm of
+      overlay error is normal; 3&nbsp;mm is not. If the arithmetic and the plate do not agree, change the boring distance
+      rather than the door.</li>
+  <li><strong>Inset doors need more than a smaller size.</strong> They need a stop, a hinge with an inset arm, and a
+      consistent reveal on all four sides — usually a 2&nbsp;mm or 3&nbsp;mm gap, not a 1/8&nbsp;in one.</li>
+</ul>
+
+<div class="note"><b>Hardware is not universal.</b> Every 35&nbsp;mm cup hinge uses the same bore, but the screw pattern,
+cup depth and fixed distance differ between makers: Hettich uses a 52&nbsp;mm pattern, Blum 45&nbsp;mm, and a door bored
+for one will not take the other without new holes. Put the part number on the drawing, and let the plate in the hinge
+catalogue be the final word.</div>
+</div>
+
+<p class="next"><b>Next in the workflow.</b> Cut the doors from sheet goods? The <a href="/tools/woodworking/plywood-cut-list-calculator/">plywood cut list calculator</a> gives the sheet count, and if the doors are solid wood the <a href="/tools/woodworking/wood-movement-calculator/">wood movement calculator</a> says how much clearance the panel behind them needs.</p><section class="faq" id="faq"><h2>Frequently asked questions</h2>
+<details><summary>How much bigger than the opening should a cabinet door be?</summary><div class="a">For a full overlay door, the opening plus twice the overlay on each side — typically 1/2 in per side, so a 24 in opening gets a 25 in door. For a pair, each door is half of that total minus the gap: (25 − 0.125) ÷ 2 = 12 7/16 in. Inset doors are the opposite: opening minus twice the reveal.</div></details>
+<details><summary>What is the overlay on a standard Blum hinge?</summary><div class="a">The hinge does not have an overlay; the combination does. Overlay = fixed distance (11 mm for a full-overlay CLIP top 110°) + boring distance (3–7 mm) − plate height (0, 3, 4.5, 6 or 9 mm). With a 5 mm bore on a 0 mm plate the door covers 16 mm (5/8 in); with the same bore on a 3 mm plate, 13 mm.</div></details>
+<details><summary>Where does the 35 mm cup go on the door?</summary><div class="a">Cup centre = boring distance + 17.5 mm from the door edge, so the usual 5 mm boring distance puts it 22.5 mm (7/8 in) in. Bore 35 mm diameter and at least 13 mm deep, with the dowel holes 45 mm apart and 9.5 mm behind the cup centre. Those are Blum's numbers; Hettich uses a 52 mm screw pattern, so match the bore to the hinge you will fit.</div></details>
+<details><summary>How many hinges does a cabinet door need?</summary><div class="a">Two up to about 40 in of height, three to 60 in, four to 80 in and five above that, with weight deciding as well — roughly 15 lb per hinge on a small door, more on a heavy one. Blum also requires the distance between the top and bottom hinge to be greater than the door width so the door hangs flat.</div></details>
+<details><summary>How big a gap do I need between two doors?</summary><div class="a">It depends on door thickness and boring distance, not on taste alone. At a 5 mm bore, Blum's minimum reveal is 0.9 mm for a 19 mm door, 1.7 mm at 22 mm and 2.4 mm at 24 mm. A 1/8 in (3.2 mm) gap clears all of those and hides the inevitable 1 mm of adjustment.</div></details>
+<details><summary>Why do my doors show the cabinet edge when closed?</summary><div class="a">Either the overlay is smaller than the side panel thickness, or the plate is taller than the arithmetic assumed. A 16 mm overlay on a 19 mm panel leaves 3 mm of panel showing, which is normal — but if it is showing more than the drawing, check the plate first: one plate step is 3 mm of overlay on every door.</div></details>
+<details><summary>Can I use this for drawer fronts?</summary><div class="a">Partly. Drawer fronts use the same overlay arithmetic (opening + 2 × overlay, minus gaps between stacked fronts), but the hardware is a slide, not a hinge, and the box has to fit inside the opening: side-mount slides take about 1/2 in per side, under-mount slides need the box width to be the opening minus 42 mm. Size the box from the slide, then the front from the opening.</div></details>
+</section>
+
+<!-- AdSense slot: bottom — paste this block in place of the placeholder div.
+     <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3954424837501873"
+          data-ad-slot="3333333333" data-ad-format="auto" data-full-width-responsive="true"></ins>
+     The page also needs <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3954424837501873" crossorigin="anonymous"></script>
+     and that host added to script-src in the CSP <meta> tag. Keep this wrapper's min-height. -->
+<div class="ad-slot" role="complementary" aria-label="Advertisement" style="min-height:250px">AdSense · article end</div>
+
+<section class="related"><h2>Related calculators</h2><ul><li><a href="/tools/woodworking/plywood-cut-list-calculator/">Plywood cut list calculator</a></li><li><a href="/tools/woodworking/wood-movement-calculator/">Wood movement calculator</a></li><li><a href="/tools/woodworking/board-feet-calculator/">Board feet calculator</a></li><li><a href="/tools/woodworking/stair-stringer-calculator/">Stair stringer calculator</a></li></ul></section>
+
+</article>
+</div></main>
+<footer class="site-footer"><div class="wrap">
+  <nav aria-label="Footer">
+    <a href="/tools/">All tools</a>
+    <a href="/tools/woodworking/">Woodworking &amp; Interiors</a>
+    <a href="/tools/about/">About &amp; disclaimer</a>
+    <a href="/tools.html">Browser tools</a>
+    <a href="/">barbellsoft.com</a>
+    <a href="/privacy.html">Privacy</a>
+    <a href="/terms.html">Terms</a>
+    <a href="/feedback.html">Feedback</a>
+  </nav>
+  <p>© 2026 Barbellsoft. Calculators are free to use, run in your browser, and send nothing you type.</p>
+</div></footer>
+<script>
+(function(){
+  /* CORE:START */
+  var FD={full:11, face:11, half:1.5, inset:0};      /* fixed distance, mm */
+  var PLATES=[0,3,4.5,6,9];
+  var MIN_GAP={16:0.5,19:0.9,22:1.7,24:2.4,26:3.4};  /* Blum 110°, B = 5, mm */
+
+  function mmToIn(mm){ return mm/25.4; }
+  function inToMm(inches){ return inches*25.4; }
+
+  function doorSizes(i){
+    var ow=Number(i.ow)||0, oh=Number(i.oh)||0, ov=Number(i.overlay)||0;
+    var gap=Number(i.pairgap)||0, leaves=Number(i.leaves)===2?2:1;
+    if(ow<=0||oh<=0) return {valid:false};
+    var w, coverage, h;
+    if(i.style==='inset'){
+      w=ow-2*ov; h=oh-2*ov; coverage=null;
+      if(leaves===2){ w=(ow-2*ov-gap)/2; }
+    } else {
+      coverage=ow+2*ov;
+      w= leaves===2 ? (coverage-gap)/2 : coverage;
+      h=oh+2*ov;
+    }
+    return {valid:w>0&&h>0, leafW:w, leafH:h, coverage:coverage, leaves:leaves};
+  }
+
+  function hingeFit(i){
+    var inset=(i.style==='inset');
+    var olMm=inset?0:inToMm(Number(i.overlay)||0);
+    var fd=FD[i.style]!==undefined?FD[i.style]:11;
+    var B=Number(i.bore)||5, H=Number(i.plate)||0;
+    var given=fd+B-H;
+    var neededPlate=fd+B-olMm;
+    var best=null;
+    for(var b=3;b<=7;b+=0.5){
+      for(var p=0;p<PLATES.length;p++){
+        var diff=Math.abs(fd+b-PLATES[p]-olMm);
+        var score=diff + (b===5?0:0.15) + (PLATES[p]===0?0:0.1);
+        if(!best || score<best.score) best={score:score, B:b, plate:PLATES[p], diff:diff, overlay:fd+b-PLATES[p]};
+      }
+    }
+    var cupCentre=B+17.5;
+    return {fd:fd, B:B, plate:H, overlay:given, neededPlate:neededPlate, best:best, inset:inset,
+            cupCentreMm:cupCentre, cupCentreIn:mmToIn(cupCentre),
+            inTolerance: inset || Math.abs(given-olMm)<=0.5};
+  }
+
+  function hingeCount(heightIn, weightLb){
+    var n = heightIn<=40 ? 2 : heightIn<=60 ? 3 : heightIn<=80 ? 4 : 5;
+    if(weightLb && weightLb>45) n=Math.max(n,5);
+    else if(weightLb && weightLb>30) n=Math.max(n,4);
+    return Math.max(2,n);
+  }
+
+  function hingePositions(heightIn, count, endIn){
+    var out=[];
+    if(count<=0) return out;
+    if(count===1) return [heightIn/2];
+    for(var k=0;k<count;k++){
+      if(k===0) out.push(endIn);
+      else if(k===count-1) out.push(heightIn-endIn);
+      else out.push(endIn + (heightIn-2*endIn)*k/(count-1));
+    }
+    return out;
+  }
+
+  function minGap(thickIn){
+    var mm=inToMm(thickIn);
+    var keys=[16,19,22,24,26];
+    if(mm<=keys[0]) return {mm:MIN_GAP[16], exact:false};
+    if(mm>=keys[keys.length-1]) return {mm:MIN_GAP[26], exact:false};
+    for(var i=0;i<keys.length;i++){
+      if(Math.abs(keys[i]-mm)<0.6) return {mm:MIN_GAP[keys[i]], exact:true};
+    }
+    /* interpolate between the two nearest */
+    for(var j=0;j<keys.length-1;j++){
+      if(mm>keys[j]&&mm<keys[j+1]){
+        var t=(mm-keys[j])/(keys[j+1]-keys[j]);
+        return {mm:MIN_GAP[keys[j]]+(MIN_GAP[keys[j+1]]-MIN_GAP[keys[j]])*t, exact:false};
+      }
+    }
+    return {mm:MIN_GAP[19], exact:false};
+  }
+
+  function computeCabinet(input){
+    var d=doorSizes(input);
+    if(!d.valid) return {valid:false};
+    var hf=hingeFit(input);
+    var n=hingeCount(d.leafH, Number(input.weight)||0);
+    var pos=hingePositions(d.leafH, n, Number(input.endinset)||3.5);
+    var gap=minGap(Number(input.thick)||0.75);
+    var pairGapIn=Number(input.pairgap)||0;
+    var inset=Number(input.endinset)||3.5;
+    return {valid:true, door:d, hinge:hf, count:n, positions:pos, gap:gap,
+            revealOK: input.style!=='inset' || (Number(input.overlay)||0)>=mmToIn(gap.mm)-1e-9,  /* 인셋 문 틈 ≥ 두께별 최소 틈 */
+            positionsOK: inset>0 && d.leafH-2*inset>=35/25.4-1e-9,  /* 경첩 중심 간격이 35 mm 컵 지름 이상(컵 구멍이 겹치지 않게) */
+            gapOK: d.leaves===2 ? pairGapIn>=mmToIn(gap.mm)-1e-9 : true,
+            overlayIn:Number(input.overlay)||0, style:input.style};
+  }
+  /* CORE:END */
+
+  var el={};
+  ['ow','oh','style','ovLabel','leaves','overlay','pairgap','thick','bore','plate','endinset'].forEach(function(id){ el[id]=document.getElementById(id); });
+
+  function fmt(n,d){ return (isFinite(n)?n:0).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d}); }
+  function frac(inches){
+    var whole=Math.floor(inches), rem=inches-whole;
+    var sixteenths=Math.round(rem*32);   /* 1/32 in 단위 */
+    if(sixteenths===32){ whole+=1; sixteenths=0; }
+    if(sixteenths===0) return whole+' in';
+    var den=32; while(sixteenths%2===0){ sixteenths/=2; den/=2; }
+    return whole+' '+sixteenths+'/'+den+' in';
+  }
+
+  function readInputs(){
+    return {ow:el.ow.value, oh:el.oh.value, style:el.style.value, leaves:el.leaves.value,
+            overlay:el.overlay.value, pairgap:el.pairgap.value, thick:el.thick.value,
+            bore:el.bore.value, plate:el.plate.value, endinset:el.endinset.value};
+  }
+
+  function syncOverlayDefault(){
+    var style=el.style.value;
+    if(style==='inset'){ el.overlay.value='0.125'; el.ovLabel.innerHTML='Reveal per side <em>(in)</em>'; }
+    else if(style==='half'){ el.overlay.value='0.3125'; el.ovLabel.innerHTML='Overlay per side <em>(in)</em>'; }
+    else { el.overlay.value='0.5'; el.ovLabel.innerHTML='Overlay per side <em>(in)</em>'; }
+  }
+
+  function update(){
+    var r=computeCabinet(readInputs());
+    var badge=document.getElementById('verdict'), msg=document.getElementById('msg');
+    if(!r.valid){
+      document.getElementById('doorOut').innerHTML='—';
+      badge.className='badge neutral'; badge.textContent='Enter the opening';
+      msg.className='msg info'; msg.textContent='Enter the opening to size the doors and place the hinges.';
+      ['kLeaf','kCover','kOL','kPlate','kCup','kCount','kPos','kGap'].forEach(function(id){ document.getElementById(id).textContent='—'; });
+      return;
+    }
+    var d=r.door, hf=r.hinge;
+    document.getElementById('doorOut').innerHTML=frac(d.leafW)+' × '+frac(d.leafH);
+    var warns=[];
+    if(!r.hinge.inTolerance) warns.push('your boring distance and plate give '+fmt(r.hinge.overlay,1)+' mm of overlay, not '+fmt(inToMm(r.overlayIn),1)+' mm');
+    if(!r.revealOK) warns.push('the '+frac(Number(el.overlay.value))+' reveal is below the '+fmt(mmToIn(r.gap.mm),3)+' in minimum gap for a '+fmt(Number(el.thick.value),2)+' in door — it will bind at the hinge edge');
+    if(!r.positionsOK) warns.push('the end inset is too large for a '+frac(d.leafH)+' door: the hinge cups overlap or cross — reduce it');
+    if(!r.gapOK) warns.push('the pair gap is below the '+fmt(mmToIn(r.gap.mm),2)+' in minimum for a '+fmt(Number(el.thick.value),2)+' in door');
+    badge.className= warns.length? 'badge bad':'badge ok';
+    badge.textContent= warns.length? 'Check the hinge setup':'Door and hinge agree';
+    msg.className= warns.length? 'msg bad':'msg ok';
+    msg.textContent = warns.length
+      ? warns.join('; ')+'.'
+      : (d.leaves===2 ? 'Two doors of '+frac(d.leafW)+' with a '+frac(Number(el.pairgap.value))+' gap' :
+                        'One door of '+frac(d.leafW)+' × '+frac(d.leafH))+
+        ' on '+r.count+' hinges'+(r.hinge.inset ? ', inset with a '+frac(Number(el.overlay.value))+' reveal' :
+          (r.style==='half' ? ', half-overlay hinge (fixed distance 1.5 mm — confirm with your hinge catalogue)' :
+          (r.hinge.best ? ', '+fmt(r.hinge.best.B,1)+' mm bore with a '+fmt(r.hinge.best.plate,1)+' mm plate' : '')))+'.';
+    document.getElementById('kLeaf').textContent=frac(d.leafW)+' × '+frac(d.leafH);
+    document.getElementById('kCover').textContent=d.coverage? fmt(d.coverage,3)+' in' : 'inset';
+    document.getElementById('kOL').textContent= r.hinge.inset ? 'inset — overlay 0' :
+      fmt(r.hinge.overlay,1)+' mm ('+fmt(mmToIn(r.hinge.overlay),3)+' in)';
+    document.getElementById('kPlate').textContent= r.hinge.best
+      ? fmt(r.hinge.best.plate,1)+' mm plate at '+fmt(r.hinge.best.B,1)+' mm bore'
+      : '—';
+    document.getElementById('kCup').textContent=fmt(r.hinge.cupCentreMm,1)+' mm ('+fmt(r.hinge.cupCentreIn,3)+' in)';
+    document.getElementById('kCount').textContent=r.count+' per door';
+    document.getElementById('kPos').textContent=r.positions.map(function(p){ return fmt(p,2)+' in'; }).join(' · ');
+    document.getElementById('kGap').textContent=fmt(mmToIn(r.gap.mm),3)+' in ('+fmt(r.gap.mm,1)+' mm)';
+  }
+
+  el.style.addEventListener('change',function(){ syncOverlayDefault(); update(); });
+  ['ow','oh','leaves','overlay','pairgap','thick','bore','plate','endinset'].forEach(function(id){
+    el[id].addEventListener('input',update);
+    el[id].addEventListener('change',update);
+  });
+  update();
+})();
+</script>
+</body>
+</html>
