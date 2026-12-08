@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Electrical &amp; HVAC Calculators (NEC) | Barbellsoft</title>
+<meta name="description" content="NEC conduit fill, wire size and voltage drop, breaker sizing and ASHRAE duct sizing — four free calculators that work through one electrical design in order.">
+<link rel="canonical" href="https://barbellsoft.com/tools/electrical/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Barbellsoft">
+<meta property="og:title" content="Electrical &amp; HVAC Calculators (NEC) | Barbellsoft">
+<meta property="og:description" content="NEC conduit fill, wire size and voltage drop, breaker sizing and ASHRAE duct sizing — four free calculators that work through one electrical design in order.">
+<meta property="og:url" content="https://barbellsoft.com/tools/electrical/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Electrical &amp; HVAC Calculators (NEC) | Barbellsoft">
+<meta name="twitter:description" content="NEC conduit fill, wire size and voltage drop, breaker sizing and ASHRAE duct sizing — four free calculators that work through one electrical design in order.">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "CollectionPage",
+   "@id": "https://barbellsoft.com/tools/electrical/",
+   "name": "Electrical and HVAC calculators",
+   "url": "https://barbellsoft.com/tools/electrical/",
+   "description": "NEC conduit fill, wire size and voltage drop, breaker sizing and ASHRAE duct sizing — four free calculators that work through one electrical design in order.",
+   "inLanguage": "en",
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://barbellsoft.com/#org",
+    "name": "Barbellsoft",
+    "url": "https://barbellsoft.com/"
+   },
+   "dateModified": "2026-12-08",
+   "mainEntity": {
+    "@type": "ItemList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "url": "https://barbellsoft.com/tools/electrical/conduit-fill-calculator/",
+      "name": "Conduit fill calculator"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "url": "https://barbellsoft.com/tools/electrical/wire-size-voltage-drop-calculator/",
+      "name": "Wire size &amp; voltage drop calculator"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "url": "https://barbellsoft.com/tools/electrical/breaker-wire-size-calculator/",
+      "name": "Breaker &amp; wire size calculator"
+     },
+     {
+      "@type": "ListItem",
+      "position": 4,
+      "url": "https://barbellsoft.com/tools/electrical/duct-sizing-calculator/",
+      "name": "Duct size calculator"
+     }
+    ]
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://barbellsoft.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Tools",
+     "item": "https://barbellsoft.com/tools/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Electrical &amp; HVAC"
+    }
+   ]
+  }
+ ]
+}</script>
+<meta name="fediverse:creator" content="@barbellsoft@mastodon.social">
+<link rel="icon" href="/img/barbellsoft.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<meta name="theme-color" content="#1c1c1c">
+<meta name="google-adsense-account" content="ca-pub-3954424837501873">
+<style>
+:root{
+  --ink:#1c1c1c; --body:#3a3a3a; --muted:#6b6b6b; --line:#e6e1d8; --bg:#f9f7f3; --card:#fff;
+  --brand:#c42f09; --brand-dk:#a82708; --brand-soft:#fbeee9;
+  --ok:#0b6b3a; --okbg:#eaf7ef; --bad:#b42318; --badbg:#fef3f2; --warn:#b54708; --warnbg:#fffaeb;
+  --r:12px; --shadow:0 1px 2px rgba(28,28,28,.05),0 18px 40px -30px rgba(28,28,28,.35);
+  --font:system-ui,-apple-system,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",Roboto,Arial,sans-serif;
+  --mono:ui-monospace,"SF Mono","Cascadia Mono",Consolas,monospace;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--body);font:16px/1.65 var(--font)}
+img{max-width:100%;height:auto}
+a{color:var(--brand);text-underline-offset:3px}
+a:hover{color:var(--brand-dk)}
+:focus-visible{outline:3px solid rgba(196,47,9,.45);outline-offset:2px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 12px;border-radius:6px;z-index:10}
+.skip:focus{left:8px;color:#fff}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+.narrow{max-width:820px}
+.site-header{background:var(--card);border-bottom:1px solid var(--line)}
+.site-header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 24px;padding-top:10px;padding-bottom:10px}
+.brand{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:20px;color:var(--ink);text-decoration:none;letter-spacing:-.02em}
+.brand em{font-style:normal;color:#e8380d}
+.brand span.sub{font-weight:600;color:var(--muted);font-size:15px;letter-spacing:0}
+.nav{display:flex;flex-wrap:wrap;gap:2px 18px}
+.nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:6px 0;border-bottom:2px solid transparent}
+.nav a:hover{color:var(--brand)}
+.nav a[aria-current="page"]{border-bottom-color:#e8380d}
+main{padding:20px 0 56px}
+.crumbs{font-size:13px;color:var(--muted);padding:6px 0 14px}
+.crumbs a{color:var(--muted);text-decoration:none}
+.crumbs a:hover{color:var(--brand)}
+.crumbs span[aria-current]{color:#4a4a4a}
+h1{font-size:clamp(27px,4vw,38px);line-height:1.15;letter-spacing:-.022em;color:var(--ink);margin:.2em 0 .3em;font-weight:780}
+.lede{font-size:17.5px;line-height:1.62;color:#4a4a4a;margin:0 0 18px;max-width:70ch}
+.meta-line{font-size:13px;color:var(--muted);margin:0 0 18px;display:flex;flex-wrap:wrap;gap:6px 16px}
+.meta-line b{color:#4a4a4a;font-weight:650}
+.ad-slot{margin:24px 0;display:flex;align-items:center;justify-content:center;border:1px dashed #d9d3c8;border-radius:10px;
+  background:repeating-linear-gradient(45deg,#fcfbf9,#fcfbf9 10px,#f6f2ea 10px,#f6f2ea 20px);color:#a49c8f;
+  font-size:12px;letter-spacing:.06em;text-transform:uppercase;text-align:center;padding:8px}
+.calc{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:22px;margin:0 0 8px}
+.calc h2{margin:0 0 2px;font-size:14px;text-transform:uppercase;letter-spacing:.09em;color:var(--brand);font-weight:750}
+.calc .sub{margin:0 0 18px;font-size:14px;color:var(--muted)}
+.calc-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:26px;align-items:start}
+@media(max-width:880px){.calc-grid{grid-template-columns:1fr}}
+.field{display:block;margin-bottom:14px}
+.field>span{display:block;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#6b6b6b;margin-bottom:6px}
+.field>span em{font-style:normal;text-transform:none;letter-spacing:0;color:#9a9285;font-weight:500}
+input,select,button{font:inherit;color:var(--ink)}
+input[type=number],input[type=text],select{width:100%;min-height:42px;padding:9px 12px;border:1px solid #d6d0c5;border-radius:9px;background:#fff;transition:border-color .12s,box-shadow .12s}
+input[type=number]:focus,input[type=text]:focus,select:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(196,47,9,.13)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+@media(max-width:520px){.row2,.row3{grid-template-columns:1fr}}
+.hint{font-size:12.5px;color:#9a9285;margin:6px 0 0}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border-radius:9999px;border:1px solid #d6d0c5;background:#fff;
+  font-size:14px;font-weight:650;cursor:pointer;color:#3a3a3a;min-height:38px}
+.btn:hover{background:#f6f2ea}
+.btn.primary{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.primary:hover{background:var(--brand-dk)}
+.btn.icon{padding:6px;width:34px;height:34px;min-height:34px;justify-content:center;color:#9a9285;background:transparent;border-color:transparent}
+.btn.icon:hover{background:var(--badbg);color:var(--bad)}
+.btn.small{padding:6px 12px;font-size:13px;min-height:34px}
+.result{background:#fcfbf9;border:1px solid var(--line);border-radius:12px;padding:18px}
+@media(min-width:881px){.result{position:sticky;top:16px}}
+.result .label{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#9a9285;margin:0 0 4px}
+.big{font-size:clamp(27px,3.6vw,34px);font-weight:760;letter-spacing:-.025em;color:var(--ink);line-height:1.12;margin:0 0 2px}
+.big small{font-size:15px;font-weight:600;color:var(--muted);letter-spacing:0}
+.badge{display:inline-flex;align-items:center;gap:6px;padding:4px 11px;border-radius:9999px;font-size:12.5px;font-weight:700}
+.badge.ok{background:var(--okbg);color:var(--ok)}
+.badge.bad{background:var(--badbg);color:var(--bad)}
+.badge.neutral{background:#f0ece3;color:#5a5a5a}
+.result>.badge{margin:2px 0 12px}
+.kv{display:flex;justify-content:space-between;gap:14px;padding:7px 0;border-bottom:1px dashed #e6e1d8;font-size:14px}
+.kv:last-child{border-bottom:0}
+.kv span:first-child{color:#6b6b6b}
+.kv span:last-child{font-weight:650;color:var(--ink);text-align:right;font-variant-numeric:tabular-nums}
+.msg{margin:12px 0 0;padding:10px 12px;border-radius:9px;font-size:14px;line-height:1.55}
+.msg.ok{background:var(--okbg);color:#07502c}
+.msg.bad{background:var(--badbg);color:#912018}
+.msg.info{background:#f4f7fb;color:#33507a}
+.msg.warn{background:var(--warnbg);color:#7a4a06}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.prose{max-width:none}
+.prose h2{font-size:22px;line-height:1.25;color:var(--ink);letter-spacing:-.01em;margin:2em 0 .5em;font-weight:740}
+.prose h3{font-size:17px;color:var(--ink);margin:1.5em 0 .35em;font-weight:700}
+.prose p{margin:0 0 1em}
+.prose ul,.prose ol{margin:0 0 1em;padding-left:1.25em}
+.prose li{margin:.3em 0}
+.prose code{font:13.5px/1.45 var(--mono);background:#f0ece3;padding:1px 5px;border-radius:4px}
+.formula{background:#fcfbf9;border:1px solid var(--line);border-radius:9px;padding:13px 15px;margin:0 0 1em;
+  font-family:var(--mono);font-size:13.8px;line-height:1.75;overflow-x:auto;color:#1c1c1c;white-space:pre-wrap}
+.table-wrap{overflow-x:auto;margin:0 0 1.2em;border:1px solid var(--line);border-radius:10px;background:#fff}
+table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{background:#f4f0e8;font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:#5a5a5a;font-weight:700}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover td{background:#fcfbf9}
+td.num,th.num{text-align:right}
+.note{background:var(--warnbg);border-left:3px solid #f79009;border-radius:8px;padding:12px 14px;margin:0 0 1.2em;font-size:14.5px}
+.note b{color:#93370d}
+.note.blue{background:#f4f7fb;border-left-color:#6b8fb8}
+.note.blue b{color:#33507a}
+.next{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--brand);border-radius:10px;padding:13px 16px;margin:1.8em 0 0;font-size:15px}
+.next b{color:var(--ink)}
+figure{margin:0 0 1.4em}
+figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+.sheets{display:grid;gap:14px;margin:0 0 1.2em}
+.sheet-card{border:1px solid var(--line);background:#fff;border-radius:10px;padding:12px}
+.sheet-card .cap{display:flex;justify-content:space-between;font-size:13px;font-weight:650;color:#5a5a5a;margin-bottom:8px}
+.sheet-card svg{display:block;width:100%;height:auto;background:#fff;border-radius:6px}
+.faq{margin:2.2em 0 0}
+.faq h2{font-size:22px;color:var(--ink);letter-spacing:-.01em;margin:0 0 .6em;font-weight:740}
+details{border-bottom:1px solid var(--line);padding:12px 0}
+details[open]{padding-bottom:14px}
+summary{cursor:pointer;font-weight:680;color:var(--ink);font-size:16px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-weight:500;font-size:19px;line-height:1}
+details[open] summary::after{content:"–"}
+details .a{margin:10px 0 0;font-size:15px;color:#4a4a4a}
+.related{margin:2.4em 0 0;padding:18px 20px;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.related h2{font-size:15px;text-transform:uppercase;letter-spacing:.07em;color:#6b6b6b;margin:0 0 12px;font-weight:750}
+.related ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 20px;font-size:15px}
+@media(max-width:620px){.related ul{grid-template-columns:1fr}}
+.related a{font-weight:600;text-decoration:none}
+.related a:hover{text-decoration:underline}
+.related .soon{color:#a49c8f}
+.card-list{list-style:none;margin:0 0 1.4em;padding:0;display:grid;gap:12px}
+.card-list li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.card-list a{font-weight:680;text-decoration:none;font-size:17px}
+.card-list a:hover{text-decoration:underline}
+.card-list p{margin:4px 0 0;font-size:14.5px;color:#5a5a5a}
+.foot-note{font-size:13px;color:var(--muted);border-top:1px solid var(--line);margin:2.4em 0 0;padding-top:14px}
+.site-footer{border-top:1px solid var(--line);background:var(--card);padding:22px 0 34px;font-size:14px;color:var(--muted)}
+.site-footer nav{display:flex;flex-wrap:wrap;gap:4px 16px;margin-bottom:10px}
+.site-footer nav a{color:#3a3a3a}
+.site-footer p{margin:0;font-size:13px}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media print{.ad-slot,.nav,.site-footer,.crumbs,.skip{display:none}.calc .result{position:static}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+  <a class="brand" href="/"><img src="/img/barbellsoft.svg" alt="" width="28" height="28"><span>Barbell<em>soft</em> <span class="sub">Tools</span></span></a>
+  <nav class="nav" aria-label="Main">
+    <a href="/tools/">All tools</a>
+    <a aria-current="page" href="/tools/electrical/">Electrical &amp; HVAC</a>
+    <a href="/">barbellsoft.com</a>
+  </nav>
+</div></header>
+<main id="main"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/tools/">Tools</a> <span aria-hidden="true">/</span> <span aria-current="page">Electrical &amp; HVAC</span></nav>
+<article class="narrow">
+
+<h1>Electrical &amp; HVAC calculators</h1>
+<p class="lede">Four calculators that follow the order a circuit is actually designed in: how much load, how big the
+conductor, does it fit the raceway, what protects it — and for the HVAC side, how big the duct. Each one cites the
+NEC or ASHRAE clause it applies, so the answer can be checked rather than trusted.</p>
+
+<h2>The order of the work</h2>
+<p>Most mistakes on a small job come from doing these in the wrong order or leaving one out. The sequence that keeps
+the numbers honest:</p>
+<ol>
+  <li><strong>Load.</strong> What the circuit has to carry, with the 125 % factor for a continuous load. That number is
+      the input to everything else.</li>
+  <li><strong>Conductor.</strong> Size it for ampacity at the terminations (Table 310.16, usually the 75&nbsp;°C column),
+      then check the voltage drop over the actual distance. On runs past about 100&nbsp;ft the drop almost always wins
+      and the conductor grows two or three sizes.</li>
+  <li><strong>Raceway.</strong> Check that the conductors fit the pipe at 40 % fill, with the equipment grounding
+      conductor counted and mixed sizes added by area. Then check the pull itself — bends, jam ratio, support.</li>
+  <li><strong>Protection.</strong> Choose the standard breaker size from 240.6 that protects the conductor you ended up
+      with, respecting 240.4 and the small-conductor caps of 240.4(D).</li>
+</ol>
+<p>The duct calculator is the same idea in air: the airflow and the two limits (velocity and friction rate) determine
+the size, and the fittings determine whether the fan can actually do it.</p>
+
+<h2>The calculators</h2>
+<ul class="card-list">
+  <li><a href="/tools/electrical/conduit-fill-calculator/">Conduit fill calculator</a>
+    <p>NEC Chapter 9 Tables 1, 4 and 5. EMT, PVC 40/80, RMC and FMC; 40 %, 53 % and 31 % limits; 60 % for a nipple;
+    mixed conductor sizes; THHN, XHHW and THW; the smallest trade size that passes and the jam-ratio warning.</p></li>
+  <li><a href="/tools/electrical/wire-size-voltage-drop-calculator/">Wire size &amp; voltage drop calculator</a>
+    <p>VD = 2KIL/CM for single-phase and DC, 1.732KIL/CM for three-phase, K = 12.9 copper and 21.2 aluminium. Ampacity
+    from Table 310.16 with ambient and bundle derating, the 125 % continuous rule, and a full size table with the drop at
+    each.</p></li>
+  <li><a href="/tools/electrical/breaker-wire-size-calculator/">Breaker &amp; wire size calculator</a>
+    <p>Design current, standard breaker from 240.6, conductor from 310.16 and the maximum permitted protection including
+    the 240.4(B) next-size-up allowance and the 240.4(D) caps on 14, 12 and 10 AWG.</p></li>
+  <li><a href="/tools/electrical/duct-sizing-calculator/">Duct size calculator</a>
+    <p>ASHRAE friction equation Δp = 0.109136 × Q^1.9 ÷ D^5.02 and a velocity limit, applied together. Standard round
+    size, the equivalent rectangle by Huebscher, actual velocity and pressure loss over the run.</p></li>
+</ul>
+
+<h2>Three numbers worth remembering</h2>
+<ul>
+  <li><strong>3 % and 5 %.</strong> NEC 210.19(A) Informational Note 4 and 215.2(A)(1) recommend 3 % on a branch circuit
+      and 5 % from service to load. Informational notes are not mandatory, but many inspectors, energy codes and
+      equipment instructions enforce them anyway.</li>
+  <li><strong>40 %.</strong> The fill limit for three or more conductors in a raceway, and the number that decides
+      whether a pull fits. The equipment grounding conductor counts towards it.</li>
+  <li><strong>0.08 in. w.g. per 100 ft.</strong> A common residential duct friction rate — but it is a result, not a
+      rule: it comes from the static pressure the blower has left after the coil and filter, divided by the length of the
+      longest run.</li>
+</ul>
+
+<p>The woodworking side of the site is on the <a href="/tools/woodworking/">woodworking &amp; interiors hub</a>, and all
+nine calculators are listed on the <a href="/tools/">tools page</a>.</p>
+
+</article>
+</div></main>
+<footer class="site-footer"><div class="wrap">
+  <nav aria-label="Footer">
+    <a href="/tools/">All tools</a>
+    <a href="/tools/electrical/">Electrical &amp; HVAC</a>
+    <a href="/tools/woodworking/">Woodworking &amp; Interiors</a>
+    <a href="/tools/about/">About &amp; disclaimer</a>
+    <a href="/tools.html">Browser tools</a>
+    <a href="/">barbellsoft.com</a>
+    <a href="/privacy.html">Privacy</a>
+    <a href="/terms.html">Terms</a>
+    <a href="/feedback.html">Feedback</a>
+  </nav>
+  <p>© 2026 Barbellsoft. Calculators are free to use, run in your browser, and send nothing you type.</p>
+</div></footer>
+<script></script>
+</body>
+</html>

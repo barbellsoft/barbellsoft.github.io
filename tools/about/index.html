@@ -5,18 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'">
 <title>About these calculators &amp; disclaimer | Barbellsoft</title>
-<meta name="description" content="Who runs these calculators, which editions of the IRC and Wood Handbook the numbers come from, how they are tested, and what the answers are not.">
+<meta name="description" content="Who runs these calculators, which editions of the NEC, ASHRAE, IRC and Wood Handbook the numbers come from, how they are tested, and what the answers are not.">
 <link rel="canonical" href="https://barbellsoft.com/tools/about/">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Barbellsoft">
 <meta property="og:title" content="About these calculators &amp; disclaimer | Barbellsoft">
-<meta property="og:description" content="Who runs these calculators, which editions of the IRC and Wood Handbook the numbers come from, how they are tested, and what the answers are not.">
+<meta property="og:description" content="Who runs these calculators, which editions of the NEC, ASHRAE, IRC and Wood Handbook the numbers come from, how they are tested, and what the answers are not.">
 <meta property="og:url" content="https://barbellsoft.com/tools/about/">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="About these calculators &amp; disclaimer | Barbellsoft">
-<meta name="twitter:description" content="Who runs these calculators, which editions of the IRC and Wood Handbook the numbers come from, how they are tested, and what the answers are not.">
+<meta name="twitter:description" content="Who runs these calculators, which editions of the NEC, ASHRAE, IRC and Wood Handbook the numbers come from, how they are tested, and what the answers are not.">
 <script type="application/ld+json">{
  "@context": "https://schema.org",
  "@graph": [
@@ -226,6 +226,14 @@ edition, no worked example, no statement of where the answer breaks.</p>
 <h2>How the numbers are produced</h2>
 <p>Every page carries its own arithmetic in the page, and the arithmetic is the published one:</p>
 <ul>
+  <li><strong>Conduit fill</strong> — NEC Chapter 9, Table 1 (fill percentages), Table 4 (raceway areas) and Table 5
+      (conductor areas), with the Table 1 Note 7 rounding rule and the Note 4 nipple allowance.</li>
+  <li><strong>Wire size and voltage drop</strong> — NEC Table 310.16 ampacities, 2KIL/CM and 1.732KIL/CM voltage drop
+      with K = 12.9 (copper) and 21.2 (aluminium) from Chapter 9 Table 8, and the derating factors of 310.15.</li>
+  <li><strong>Breaker and conductor</strong> — NEC 240.6 standard sizes, 240.4 and 240.4(D) limits, 240.4(B) next-size-up
+      allowance, and the 125 % rule of 210.19(A)(1) and 210.20(A).</li>
+  <li><strong>Duct sizing</strong> — the ASHRAE Handbook—Fundamentals friction equation Δp = 0.109136 × Q^1.9 ÷ D^5.02 for
+      galvanised round duct at standard air, and Huebscher's equivalent diameter for rectangles.</li>
   <li><strong>Stairs</strong> — IRC R311.7.5 riser, tread, nosing, headroom and flight-length limits (2021 edition).</li>
   <li><strong>Cabinet doors and hinges</strong> — Blum's overlay formula (fixed distance + boring distance − plate
       height), 35 mm cup geometry, and Blum's minimum reveal table by door thickness.</li>
@@ -237,9 +245,9 @@ in the text are produced by that same code, so the number in the paragraph and t
 drift apart.</p>
 
 <h2>Editions and jurisdictions</h2>
-<p>US codes are revised on a three-year cycle and adopted locally, often with amendments. The IRC limits here are from the
-2021 edition. Where you
-work under a different edition, a local amendment, or a different code entirely, treat these pages
+<p>US codes are revised on a three-year cycle and adopted locally, often with amendments. The NEC values here agree
+across the 2017, 2020 and 2023 editions for the tables used, and the IRC limits are from the 2021 edition. Where you
+work under a different edition, a local amendment, or a different code entirely (IEC, BS, AS/NZS), treat these pages
 as a worked method and substitute the local tables. Each page shows the date it was last checked.</p>
 
 <h2>What the answers are not</h2>
@@ -265,6 +273,7 @@ explained in the <a href="/privacy.html">privacy policy</a>.</p>
 <footer class="site-footer"><div class="wrap">
   <nav aria-label="Footer">
     <a href="/tools/">All tools</a>
+    <a href="/tools/electrical/">Electrical &amp; HVAC</a>
     <a href="/tools/woodworking/">Woodworking &amp; Interiors</a>
     <a href="/tools/about/">About &amp; disclaimer</a>
     <a href="/tools.html">Browser tools</a>
