@@ -184,7 +184,7 @@
 <ol>
 <li>Haz clic en el botón.</li>
 <li>Selecciona tu archivo de imagen (<code>.img</code>).</li>
-<li>Elige una carpeta para los archivos recuperados, en una unidad sana. Una carpeta en la unidad que estás recuperando se rechaza. Si la unidad tiene varias particiones, los archivos de cada una van a su propia subcarpeta, como <code>volume2_exfat</code>.</li>
+<li>Elige una carpeta para los archivos recuperados, en una unidad sana. Una carpeta en la unidad que estás recuperando se rechaza. Si la unidad tiene varias particiones, los archivos de cada una van a su propia subcarpeta, como <code>volume2_exfat</code>. Cada recuperación se guarda en una subcarpeta nueva con un nombre como <code>ReviveUSB_20261210_143000</code> dentro de esa carpeta, así que volver a recuperar nunca se mezcla con un resultado anterior ni lo sobrescribe.</li>
 </ol>
 <p>El método de nombres/rutas copia todos los archivos que encuentra, no solo los eliminados. Es lo que necesitas cuando Windows dice que la unidad "no es accesible" o te pide formatearla: los archivos suelen seguir ahí y vuelven con sus nombres. Cuando encuentra archivos actuales y eliminados, los eliminados van a una carpeta aparte, <code>_deleted_files</code>, para que una copia antigua nunca quede junto al archivo actual. La carpeta de destino necesita tanto espacio libre como ocupan los archivos; si no lo tiene, el registro te avisa antes de empezar. En una unidad FAT32 de la que Windows borró archivos, el registro puede listar archivos que «pueden tener un contenido incorrecto»: Windows borró parte de dónde empiezan y en tipos como .bin no hay firma para saber cuál es el sitio correcto. Ábralos antes de confiar en ellos.</p>
 <table>
@@ -285,13 +285,13 @@
 </tr>
 <tr>
 <td><strong>Formatear</strong></td>
-<td>Formatea rápidamente el volumen como NTFS con la etiqueta <code>USB</code>. Escribes <code>FORMAT &lt;letra&gt;</code> para confirmar</td>
+<td>Formatea rápidamente el volumen con la etiqueta <code>USB</code>. Una ventana pequeña te pregunta el sistema de archivos: FAT32 (predeterminado hasta 32 GB), exFAT (predeterminado por encima de 32 GB) o NTFS. Escribes <code>FORMAT &lt;letra&gt;</code> para confirmar</td>
 <td class="ta-center">Borra los datos</td>
 <td class="ta-center">Sí</td>
 </tr>
 <tr>
 <td><strong>Reconstruir todo</strong></td>
-<td>Borra todo el disco, crea una partición nueva y la formatea rápidamente como NTFS con la etiqueta <code>USB</code>. Escribes <code>ERASE DISK &lt;número&gt;</code> para confirmar</td>
+<td>Borra todo el disco, crea una partición nueva y la formatea rápidamente con la etiqueta <code>USB</code> en el sistema de archivos que elijas, como en <strong>Formatear</strong>. Escribes <code>ERASE DISK &lt;número&gt;</code> para confirmar</td>
 <td class="ta-center">Borra los datos</td>
 <td class="ta-center">Sí</td>
 </tr>
@@ -346,7 +346,7 @@
 <p><strong>Revisar (chkdsk)</strong> y <strong>Formatear</strong> necesitan una letra de unidad. Si la unidad no tiene, el programa te indica que uses <strong>Reconstruir todo</strong>. chkdsk tampoco puede reparar una unidad RAW, porque no queda ningún sistema de archivos que corregir.</p>
 <h3 id="73-revivir-una-unidad-raw">7.3 Revivir una unidad RAW</h3>
 <p>Es el caso más habitual. Selecciona la unidad, haz clic en <strong>Reconstruir todo</strong> y escribe <code>ERASE DISK 2</code> (con tu número de disco) cuando se te pida. Suele tardar entre unos segundos y un minuto. Al terminar, la unidad recibe una letra nueva. Antes de confiarle archivos, haz clic en <strong>Actualizar</strong>, selecciona la unidad y ejecuta <strong>Probar unidad</strong>. El paso 5 del capítulo 5 explica el resultado y cómo devolver tus archivos.</p>
-<p>El nuevo sistema de archivos es NTFS, que Windows lee y escribe. Si necesitas usar la unidad en un Mac u otro dispositivo, vuelve a formatearla después con ese dispositivo o con el propio diálogo de formato de Windows.</p>
+<p>Antes de formatear, una ventana pequeña te pregunta qué sistema de archivos usar. FAT32 funciona en casi cualquier dispositivo (cámaras, dashcams, autorradios, televisores), pero ningún archivo puede tener 4 GB o más, y Windows solo formatea en FAT32 hasta 32 GB. exFAT funciona en Windows, Mac y la mayoría de los dispositivos recientes, y admite archivos grandes. NTFS es lo mejor si la unidad solo se usa en PC con Windows; un Mac puede leerla pero no escribir en ella. El valor predeterminado es FAT32 hasta 32 GB y exFAT por encima.</p>
 <h3 id="74-limpieza">7.4 Limpieza</h3>
 <p>Si creaste una imagen y ya no la necesitas, borra el archivo de imagen y el archivo de progreso que está a su lado, por ejemplo <code>disk2.img</code> y <code>disk2.img.state.json</code>.</p>
 <h3 id="75-si-la-reparación-falla">7.5 Si la reparación falla</h3>

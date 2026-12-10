@@ -184,7 +184,7 @@
 <ol>
 <li>Click the button.</li>
 <li>Select your image file (<code>.img</code>).</li>
-<li>Choose a folder for the recovered files, on a healthy drive. A folder on the drive you are recovering is refused. If the drive has several partitions, each one's files go into its own subfolder such as <code>volume2_exfat</code>.</li>
+<li>Choose a folder for the recovered files, on a healthy drive. A folder on the drive you are recovering is refused. If the drive has several partitions, each one's files go into its own subfolder such as <code>volume2_exfat</code>. Each recovery saves into a new subfolder named like <code>ReviveUSB_20261210_143000</code> inside that folder, so running a recovery again never mixes with or overwrites an earlier result.</li>
 </ol>
 <p>The names/paths method copies every file it can find, not only deleted ones. That is what you want when Windows says the drive "is not accessible" or asks you to format it: the files are usually still there, and they come back with their names. When it finds both current and deleted files, the deleted ones go into a separate <code>_deleted_files</code> folder so that an old copy never sits next to the current file. The folder you save into needs as much free space as the files; the log warns you before it starts if it does not have it. On a FAT32 drive that Windows deleted files from, the log may list files that "may be wrong inside": Windows erased part of where they start, and for types like .bin there is no signature to tell the right spot. Open those files before you rely on them.</p>
 <table>
@@ -285,13 +285,13 @@
 </tr>
 <tr>
 <td><strong>Format</strong></td>
-<td>Quick-formats the volume as NTFS with the label <code>USB</code>. You type <code>FORMAT &lt;letter&gt;</code> to confirm</td>
+<td>Quick-formats the volume with the label <code>USB</code>. A small window asks for the file system: FAT32 (default up to 32 GB), exFAT (default above 32 GB) or NTFS. You type <code>FORMAT &lt;letter&gt;</code> to confirm</td>
 <td class="ta-center">Erases data</td>
 <td class="ta-center">Yes</td>
 </tr>
 <tr>
 <td><strong>Full rebuild</strong></td>
-<td>Wipes the whole disk, creates a new partition, and quick-formats it as NTFS with the label <code>USB</code>. You type <code>ERASE DISK &lt;number&gt;</code> to confirm</td>
+<td>Wipes the whole disk, creates a new partition, and quick-formats it with the label <code>USB</code> in the file system you pick, as for <strong>Format</strong>. You type <code>ERASE DISK &lt;number&gt;</code> to confirm</td>
 <td class="ta-center">Erases data</td>
 <td class="ta-center">Yes</td>
 </tr>
@@ -346,7 +346,7 @@
 <p><strong>Check (chkdsk)</strong> and <strong>Format</strong> need a drive letter. If the drive has none, the program tells you to use <strong>Full rebuild</strong> instead. chkdsk also cannot repair a RAW drive, because there is no filesystem left to fix.</p>
 <h3 id="73-reviving-a-raw-drive">7.3 Reviving a RAW drive</h3>
 <p>This is the most common case. Select the drive, click <strong>Full rebuild</strong>, and type <code>ERASE DISK 2</code> (with your disk number) when asked. It usually takes a few seconds to a minute. When it finishes, the drive gets a new drive letter. Before you trust it with files, click <strong>Refresh</strong>, select the drive, and run <strong>Test drive</strong>. Step 5 in chapter 5 explains the result and how to put your files back.</p>
-<p>The new filesystem is NTFS, which Windows reads and writes. If you need the drive on a Mac or another device, reformat it afterwards with that device or with Windows' own format dialog.</p>
+<p>Before formatting, a small window asks which file system to use. FAT32 works with almost every device (cameras, dashcams, car stereos, TVs), but a single file cannot be 4 GB or larger, and Windows formats it only up to 32 GB. exFAT works with Windows, Mac and most newer devices and handles large files. NTFS is best when the drive is used only on Windows PCs; a Mac can read it but not write to it. The default is FAT32 up to 32 GB and exFAT above that.</p>
 <h3 id="74-cleaning-up">7.4 Cleaning up</h3>
 <p>If you made an image earlier and no longer need it, delete the image file and the progress file next to it, for example <code>disk2.img</code> and <code>disk2.img.state.json</code>.</p>
 <h3 id="75-if-the-repair-fails">7.5 If the repair fails</h3>

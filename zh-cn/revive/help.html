@@ -184,7 +184,7 @@
 <ol>
 <li>点击按钮。</li>
 <li>选择你的镜像文件（<code>.img</code>）。</li>
-<li>在正常驱动器上选择一个存放恢复文件的文件夹。位于正在恢复的驱动器上的文件夹会被拒绝。如果驱动器有多个分区，每个分区的文件会放入各自的子文件夹，例如 <code>volume2_exfat</code>。</li>
+<li>在正常驱动器上选择一个存放恢复文件的文件夹。位于正在恢复的驱动器上的文件夹会被拒绝。如果驱动器有多个分区，每个分区的文件会放入各自的子文件夹，例如 <code>volume2_exfat</code>。每次恢复都会在该文件夹中新建一个名为 <code>ReviveUSB_20261210_143000</code> 这样的子文件夹来保存，因此再次恢复不会与之前的结果混在一起，也不会覆盖它。</li>
 </ol>
 <p>名称/路径方式会复制它能找到的所有文件，而不只是已删除的文件。Windows 提示驱动器“无法访问”或要求格式化时，正该用这种方式：文件通常还在，而且会连同文件名一起恢复。如果同时找到现有文件和已删除文件，已删除的文件会放进单独的 <code>_deleted_files</code> 文件夹，这样旧副本不会和现有文件放在一起。保存用的文件夹需要有与这些文件同样多的可用空间；如果空间不够，开始之前日志会发出警告。如果是在 Windows 中删除过文件的 FAT32 驱动器，日志里可能会列出“内容可能不对”的文件：Windows 抹掉了它们起始位置的一部分，而 .bin 这类没有文件签名的格式无法判断正确位置。使用前请先打开检查。</p>
 <table>
@@ -285,13 +285,13 @@
 </tr>
 <tr>
 <td><strong>格式化</strong></td>
-<td>将卷快速格式化为 NTFS，卷标为 <code>USB</code>。需输入 <code>FORMAT &lt;盘符&gt;</code> 进行确认</td>
+<td>将卷快速格式化，卷标为 <code>USB</code>。会弹出一个小窗口询问文件系统：FAT32（32 GB 及以下的默认值）、exFAT（超过 32 GB 的默认值）或 NTFS。需输入 <code>FORMAT &lt;盘符&gt;</code> 进行确认</td>
 <td class="ta-center">清除数据</td>
 <td class="ta-center">是</td>
 </tr>
 <tr>
 <td><strong>完全重建</strong></td>
-<td>清除整个磁盘，创建新分区，并快速格式化为 NTFS，卷标为 <code>USB</code>。需输入 <code>ERASE DISK &lt;编号&gt;</code> 进行确认</td>
+<td>清除整个磁盘，创建新分区，并按所选文件系统快速格式化（与 <strong>格式化</strong> 相同），卷标为 <code>USB</code>。需输入 <code>ERASE DISK &lt;编号&gt;</code> 进行确认</td>
 <td class="ta-center">清除数据</td>
 <td class="ta-center">是</td>
 </tr>
@@ -346,7 +346,7 @@
 <p><strong>检查（chkdsk）</strong> 和 <strong>格式化</strong> 需要盘符。如果驱动器没有盘符，程序会提示你改用 <strong>完全重建</strong>。chkdsk 也无法修复 RAW 驱动器，因为已经没有可修复的文件系统了。</p>
 <h3 id="73-救活-raw-驱动器">7.3 救活 RAW 驱动器</h3>
 <p>这是最常见的情况。选择驱动器，点击 <strong>完全重建</strong>，在提示时输入 <code>ERASE DISK 2</code>（换成你的磁盘编号）。通常需要几秒到一分钟。完成后，驱动器会获得新的盘符。在把文件放上去之前，请点击 <strong>刷新</strong>，选择该驱动器，然后运行 <strong>测试驱动器</strong>。第 5 章的第 5 步说明了如何看结果以及如何把文件放回去。</p>
-<p>新的文件系统是 NTFS，Windows 可以读写。如果需要在 Mac 或其他设备上使用该驱动器，之后请用那台设备或 Windows 自带的格式化对话框重新格式化。</p>
+<p>格式化之前，会弹出一个小窗口询问使用哪种文件系统。FAT32 几乎所有设备都能使用（相机、行车记录仪、车载音响、电视），但单个文件不能达到 4 GB 或更大，而且 Windows 只能将 32 GB 及以下的驱动器格式化为 FAT32。exFAT 适用于 Windows、Mac 和大多数较新的设备，大文件也没问题。NTFS 最适合只在 Windows 电脑上使用的驱动器；Mac 只能读取不能写入。默认值是 32 GB 及以下用 FAT32，更大则用 exFAT。</p>
 <h3 id="74-清理">7.4 清理</h3>
 <p>如果之前制作的镜像已不再需要，请删除镜像文件及其旁边的进度文件，例如 <code>disk2.img</code> 和 <code>disk2.img.state.json</code>。</p>
 <h3 id="75-修复失败时">7.5 修复失败时</h3>

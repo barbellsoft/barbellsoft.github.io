@@ -184,7 +184,7 @@
 <ol>
 <li>按下按鈕。</li>
 <li>選擇映像檔（<code>.img</code>）。</li>
-<li>選擇存放復原檔案的資料夾，必須在健康的磁碟機上。位於要復原之磁碟機上的資料夾會被拒絕。如果磁碟機有多個分割區，各分割區的檔案會放進各自的子資料夾，例如 <code>volume2_exfat</code>。</li>
+<li>選擇存放復原檔案的資料夾，必須在健康的磁碟機上。位於要復原之磁碟機上的資料夾會被拒絕。如果磁碟機有多個分割區，各分割區的檔案會放進各自的子資料夾，例如 <code>volume2_exfat</code>。每次復原都會在該資料夾中建立一個名為 <code>ReviveUSB_20261210_143000</code> 這類的新子資料夾來儲存，因此再次復原不會和先前的結果混在一起，也不會覆寫它。</li>
 </ol>
 <p>名稱/路徑方式會複製它能找到的所有檔案，不只是已刪除的檔案。Windows 顯示磁碟機「無法存取」或要求格式化時，正適合用這種方式：檔案通常都還在，而且會連同名稱一起救回。如果同時找到現有檔案和已刪除檔案，已刪除的檔案會放進另外的 <code>_deleted_files</code> 資料夾，舊的副本就不會和現有檔案放在一起。儲存用的資料夾需要和這些檔案一樣多的可用空間；空間不足時，開始前記錄會先發出警告。如果是在 Windows 中刪除過檔案的 FAT32 磁碟機，記錄裡可能會列出「內容可能不對」的檔案：Windows 抹掉了它們起始位置的一部分，而 .bin 這類沒有檔案簽章的格式無法判斷正確位置。使用前請先開啟檢查。</p>
 <table>
@@ -285,13 +285,13 @@
 </tr>
 <tr>
 <td><strong>格式化</strong></td>
-<td>將磁碟區快速格式化為 NTFS，標籤為 <code>USB</code>。需輸入 <code>FORMAT &lt;letter&gt;</code> 確認</td>
+<td>將磁碟區快速格式化，標籤為 <code>USB</code>。會出現一個小視窗詢問檔案系統：FAT32（32 GB 以下的預設值）、exFAT（超過 32 GB 的預設值）或 NTFS。需輸入 <code>FORMAT &lt;letter&gt;</code> 確認</td>
 <td class="ta-center">清除資料</td>
 <td class="ta-center">是</td>
 </tr>
 <tr>
 <td><strong>完整重建</strong></td>
-<td>清除整個磁碟、建立新的分割區，並快速格式化為 NTFS，標籤為 <code>USB</code>。需輸入 <code>ERASE DISK &lt;number&gt;</code> 確認</td>
+<td>清除整個磁碟、建立新的分割區，並依所選檔案系統快速格式化（與 <strong>格式化</strong> 相同），標籤為 <code>USB</code>。需輸入 <code>ERASE DISK &lt;number&gt;</code> 確認</td>
 <td class="ta-center">清除資料</td>
 <td class="ta-center">是</td>
 </tr>
@@ -346,7 +346,7 @@
 <p><strong>檢查(chkdsk)</strong> 與 <strong>格式化</strong> 需要磁碟機代號。如果磁碟機沒有代號，程式會提示改用 <strong>完整重建</strong>。chkdsk 也無法修復 RAW 磁碟機，因為已經沒有可修復的檔案系統。</p>
 <h3 id="73-救活-raw-磁碟機">7.3 救活 RAW 磁碟機</h3>
 <p>這是最常見的情況。選擇磁碟機，按 <strong>完整重建</strong>，出現提示時輸入 <code>ERASE DISK 2</code>（換成你的磁碟編號）。通常只需要幾秒到一分鐘。完成後，磁碟機會取得新的磁碟機代號。把檔案放上去之前，請按 <strong>🔄 重新整理</strong>，選擇磁碟機，然後執行 <strong>測試磁碟機</strong>。結果怎麼看以及如何把檔案放回去，請看第 5 章的步驟 5。</p>
-<p>新的檔案系統是 NTFS，Windows 可以讀寫。如果需要在 Mac 或其他裝置上使用，之後再用該裝置或 Windows 內建的格式化對話方塊重新格式化即可。</p>
+<p>格式化之前，會出現一個小視窗詢問要使用哪種檔案系統。FAT32 幾乎所有裝置都能使用（相機、行車記錄器、車用音響、電視），但單一檔案不能達到 4 GB 或更大，而且 Windows 只能將 32 GB 以下的磁碟機格式化為 FAT32。exFAT 適用於 Windows、Mac 和大多數較新的裝置，大型檔案也沒問題。NTFS 最適合只在 Windows 電腦上使用的磁碟機；Mac 只能讀取不能寫入。預設值是 32 GB 以下用 FAT32，更大則用 exFAT。</p>
 <h3 id="74-清理">7.4 清理</h3>
 <p>如果先前建立的映像檔已經不需要，請刪除映像檔以及旁邊的進度檔，例如 <code>disk2.img</code> 與 <code>disk2.img.state.json</code>。</p>
 <h3 id="75-如果修復失敗">7.5 如果修復失敗</h3>

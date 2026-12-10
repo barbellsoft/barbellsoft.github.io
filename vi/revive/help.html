@@ -184,7 +184,7 @@
 <ol>
 <li>Bấm nút.</li>
 <li>Chọn tệp ảnh đĩa (<code>.img</code>).</li>
-<li>Chọn thư mục lưu tệp đã khôi phục, trên một ổ còn tốt. Thư mục nằm trên ổ đang khôi phục sẽ bị từ chối. Nếu ổ có nhiều phân vùng, tệp của mỗi phân vùng được đặt vào thư mục con riêng, chẳng hạn <code>volume2_exfat</code>.</li>
+<li>Chọn thư mục lưu tệp đã khôi phục, trên một ổ còn tốt. Thư mục nằm trên ổ đang khôi phục sẽ bị từ chối. Nếu ổ có nhiều phân vùng, tệp của mỗi phân vùng được đặt vào thư mục con riêng, chẳng hạn <code>volume2_exfat</code>. Mỗi lần khôi phục sẽ lưu vào một thư mục con mới tên như <code>ReviveUSB_20261210_143000</code> bên trong thư mục đó, nên khôi phục lại không bao giờ lẫn vào hay ghi đè kết quả trước.</li>
 </ol>
 <p>Cách tên/thư mục sao chép mọi tệp tìm được, không chỉ tệp đã xóa. Đây là cách bạn cần khi Windows báo ổ "không thể truy cập" hoặc yêu cầu định dạng ổ: tệp thường vẫn còn đó và được lấy lại kèm tên. Khi tìm thấy cả tệp hiện có lẫn tệp đã xóa, tệp đã xóa được đặt vào thư mục riêng <code>_deleted_files</code> để bản cũ không bao giờ nằm cạnh tệp hiện tại. Thư mục lưu cần dung lượng trống bằng tổng dung lượng các tệp; nếu không đủ, nhật ký sẽ cảnh báo trước khi bắt đầu. Với ổ FAT32 mà Windows đã xóa tệp, nhật ký có thể liệt kê các tệp "có thể sai nội dung": Windows đã xóa một phần vị trí bắt đầu của chúng, còn các loại như .bin không có chữ ký để tìm đúng chỗ. Hãy mở các tệp đó ra kiểm tra trước khi dùng.</p>
 <table>
@@ -285,13 +285,13 @@
 </tr>
 <tr>
 <td><strong>Định dạng</strong></td>
-<td>Định dạng nhanh ổ đĩa thành NTFS với nhãn <code>USB</code>. Bạn gõ <code>FORMAT &lt;ký tự&gt;</code> để xác nhận</td>
+<td>Định dạng nhanh ổ đĩa với nhãn <code>USB</code>. Một cửa sổ nhỏ hỏi hệ thống tệp: FAT32 (mặc định đến 32 GB), exFAT (mặc định khi trên 32 GB) hoặc NTFS. Bạn gõ <code>FORMAT &lt;ký tự&gt;</code> để xác nhận</td>
 <td class="ta-center">Xóa dữ liệu</td>
 <td class="ta-center">Có</td>
 </tr>
 <tr>
 <td><strong>Tạo lại toàn bộ</strong></td>
-<td>Xóa sạch toàn bộ đĩa, tạo phân vùng mới, và định dạng nhanh thành NTFS với nhãn <code>USB</code>. Bạn gõ <code>ERASE DISK &lt;số&gt;</code> để xác nhận</td>
+<td>Xóa sạch toàn bộ đĩa, tạo phân vùng mới, và định dạng nhanh với nhãn <code>USB</code> theo hệ thống tệp bạn chọn, giống <strong>Định dạng</strong>. Bạn gõ <code>ERASE DISK &lt;số&gt;</code> để xác nhận</td>
 <td class="ta-center">Xóa dữ liệu</td>
 <td class="ta-center">Có</td>
 </tr>
@@ -346,7 +346,7 @@
 <p><strong>Kiểm tra (chkdsk)</strong> và <strong>Định dạng</strong> cần ký tự ổ đĩa. Nếu ổ không có, chương trình sẽ bảo bạn dùng <strong>Tạo lại toàn bộ</strong>. chkdsk cũng không sửa được ổ RAW, vì không còn hệ thống tệp nào để sửa.</p>
 <h3 id="73-hồi-sinh-ổ-raw">7.3 Hồi sinh ổ RAW</h3>
 <p>Đây là trường hợp phổ biến nhất. Chọn ổ đĩa, bấm <strong>Tạo lại toàn bộ</strong>, và gõ <code>ERASE DISK 2</code> (với số đĩa của bạn) khi được hỏi. Việc này thường mất từ vài giây đến một phút. Khi xong, ổ đĩa có ký tự ổ mới. Trước khi tin tưởng lưu tệp lên ổ, hãy bấm <strong>Làm mới</strong>, chọn ổ đĩa và chạy <strong>Kiểm tra ổ</strong>. Bước 5 ở chương 5 giải thích kết quả và cách chép tệp trở lại.</p>
-<p>Hệ thống tệp mới là NTFS, Windows đọc và ghi được. Nếu bạn cần dùng ổ trên Mac hoặc thiết bị khác, hãy định dạng lại sau đó bằng thiết bị đó hoặc bằng hộp thoại định dạng của chính Windows.</p>
+<p>Trước khi định dạng, một cửa sổ nhỏ hỏi dùng hệ thống tệp nào. FAT32 dùng được trên hầu hết mọi thiết bị (máy ảnh, camera hành trình, dàn âm thanh ô tô, TV) nhưng mỗi tệp không được từ 4 GB trở lên, và Windows chỉ định dạng FAT32 cho ổ tối đa 32 GB. exFAT dùng được trên Windows, Mac và hầu hết thiết bị mới, tệp lớn cũng không sao. NTFS tốt nhất khi ổ chỉ dùng trên máy tính Windows; Mac đọc được nhưng không ghi được. Mặc định là FAT32 cho ổ đến 32 GB và exFAT khi lớn hơn.</p>
 <h3 id="74-dọn-dẹp">7.4 Dọn dẹp</h3>
 <p>Nếu trước đó bạn đã tạo ảnh đĩa và không cần nữa, hãy xóa tệp ảnh đĩa và tệp tiến trình nằm cạnh nó, ví dụ <code>disk2.img</code> và <code>disk2.img.state.json</code>.</p>
 <h3 id="75-nếu-sửa-chữa-thất-bại">7.5 Nếu sửa chữa thất bại</h3>

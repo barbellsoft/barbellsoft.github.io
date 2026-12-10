@@ -184,7 +184,7 @@
 <ol>
 <li>Klicken Sie auf die Schaltfläche.</li>
 <li>Wählen Sie Ihre Imagedatei (<code>.img</code>).</li>
-<li>Wählen Sie einen Ordner für die geretteten Dateien auf einem intakten Laufwerk. Ein Ordner auf dem Laufwerk, das Sie retten, wird abgelehnt. Hat das Laufwerk mehrere Partitionen, landen die Dateien jeder Partition in einem eigenen Unterordner wie <code>volume2_exfat</code>.</li>
+<li>Wählen Sie einen Ordner für die geretteten Dateien auf einem intakten Laufwerk. Ein Ordner auf dem Laufwerk, das Sie retten, wird abgelehnt. Hat das Laufwerk mehrere Partitionen, landen die Dateien jeder Partition in einem eigenen Unterordner wie <code>volume2_exfat</code>. Jede Wiederherstellung speichert in einen neuen Unterordner wie <code>ReviveUSB_20261210_143000</code> in diesem Ordner, damit eine erneute Wiederherstellung nie mit einem früheren Ergebnis vermischt wird oder es überschreibt.</li>
 </ol>
 <p>Die Namen/Pfade-Methode kopiert alle Dateien, die sie findet, nicht nur gelöschte. Genau das brauchen Sie, wenn Windows meldet, dass auf das Laufwerk „nicht zugegriffen werden kann“, oder verlangt, es zu formatieren: Die Dateien sind meist noch da und kommen mit ihren Namen zurück. Findet sie sowohl aktuelle als auch gelöschte Dateien, landen die gelöschten in einem eigenen Ordner <code>_deleted_files</code>, damit eine alte Kopie nie neben der aktuellen Datei liegt. Der Zielordner braucht so viel freien Speicher, wie die Dateien belegen; reicht er nicht, warnt das Protokoll vor dem Start. Auf einem FAT32-Laufwerk, auf dem Windows Dateien gelöscht hat, kann das Protokoll Dateien auflisten, die „falschen Inhalt haben können“: Windows hat einen Teil ihrer Startposition gelöscht, und bei Typen wie .bin gibt es keine Signatur, um die richtige Stelle zu erkennen. Öffnen Sie diese Dateien, bevor Sie sich darauf verlassen.</p>
 <table>
@@ -285,13 +285,13 @@
 </tr>
 <tr>
 <td><strong>Formatieren</strong></td>
-<td>Schnellformatiert das Volume als NTFS mit der Bezeichnung <code>USB</code>. Zur Bestätigung tippen Sie <code>FORMAT &lt;Buchstabe&gt;</code></td>
+<td>Schnellformatiert das Volume mit der Bezeichnung <code>USB</code>. Ein kleines Fenster fragt nach dem Dateisystem: FAT32 (Standard bis 32 GB), exFAT (Standard über 32 GB) oder NTFS. Zur Bestätigung tippen Sie <code>FORMAT &lt;Buchstabe&gt;</code></td>
 <td class="ta-center">Löscht Daten</td>
 <td class="ta-center">Ja</td>
 </tr>
 <tr>
 <td><strong>Neu aufbauen</strong></td>
-<td>Löscht den ganzen Datenträger, legt eine neue Partition an und schnellformatiert sie als NTFS mit der Bezeichnung <code>USB</code>. Zur Bestätigung tippen Sie <code>ERASE DISK &lt;Nummer&gt;</code></td>
+<td>Löscht den ganzen Datenträger, legt eine neue Partition an und schnellformatiert sie mit der Bezeichnung <code>USB</code> im gewählten Dateisystem, wie bei <strong>Formatieren</strong>. Zur Bestätigung tippen Sie <code>ERASE DISK &lt;Nummer&gt;</code></td>
 <td class="ta-center">Löscht Daten</td>
 <td class="ta-center">Ja</td>
 </tr>
@@ -346,7 +346,7 @@
 <p><strong>Prüfen (chkdsk)</strong> und <strong>Formatieren</strong> brauchen einen Laufwerksbuchstaben. Hat das Laufwerk keinen, verweist das Programm auf <strong>Neu aufbauen</strong>. chkdsk kann auch kein RAW-Laufwerk reparieren, weil kein Dateisystem mehr da ist.</p>
 <h3 id="73-ein-raw-laufwerk-wiederbeleben">7.3 Ein RAW-Laufwerk wiederbeleben</h3>
 <p>Das ist der häufigste Fall. Wählen Sie das Laufwerk, klicken Sie auf <strong>Neu aufbauen</strong> und tippen Sie auf Nachfrage <code>ERASE DISK 2</code> (mit Ihrer Datenträgernummer). Das dauert meist einige Sekunden bis eine Minute. Danach erhält das Laufwerk einen neuen Laufwerksbuchstaben. Bevor Sie ihm wieder Dateien anvertrauen, klicken Sie auf <strong>Aktualisieren</strong>, wählen das Laufwerk und führen <strong>Laufwerk testen</strong> aus. Schritt 5 in Kapitel 5 erklärt das Ergebnis und wie Sie Ihre Dateien zurückbringen.</p>
-<p>Das neue Dateisystem ist NTFS, das Windows lesen und schreiben kann. Brauchen Sie das Laufwerk an einem Mac oder einem anderen Gerät, formatieren Sie es danach mit diesem Gerät oder mit dem Formatierungsdialog von Windows neu.</p>
+<p>Vor dem Formatieren fragt ein kleines Fenster, welches Dateisystem das Laufwerk erhalten soll. FAT32 funktioniert mit fast jedem Gerät (Kameras, Dashcams, Autoradios, Fernseher), aber eine einzelne Datei darf nicht 4 GB oder größer sein, und Windows formatiert FAT32 nur bis 32 GB. exFAT funktioniert mit Windows, Mac und den meisten neueren Geräten und verträgt große Dateien. NTFS ist am besten, wenn das Laufwerk nur an Windows-PCs benutzt wird; ein Mac kann es lesen, aber nicht beschreiben. Standard ist FAT32 bis 32 GB und darüber exFAT.</p>
 <h3 id="74-aufräumen">7.4 Aufräumen</h3>
 <p>Haben Sie früher ein Image erstellt und brauchen es nicht mehr, löschen Sie die Imagedatei und die Fortschrittsdatei daneben, zum Beispiel <code>disk2.img</code> und <code>disk2.img.state.json</code>.</p>
 <h3 id="75-wenn-die-reparatur-scheitert">7.5 Wenn die Reparatur scheitert</h3>

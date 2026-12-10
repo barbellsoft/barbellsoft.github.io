@@ -184,7 +184,7 @@
 <ol>
 <li>Cliquez sur le bouton.</li>
 <li>Sélectionnez votre fichier image (<code>.img</code>).</li>
-<li>Choisissez un dossier pour les fichiers récupérés, sur un lecteur en bon état. Un dossier sur le lecteur que vous récupérez est refusé. Si le lecteur a plusieurs partitions, les fichiers de chacune vont dans leur propre sous-dossier, par exemple <code>volume2_exfat</code>.</li>
+<li>Choisissez un dossier pour les fichiers récupérés, sur un lecteur en bon état. Un dossier sur le lecteur que vous récupérez est refusé. Si le lecteur a plusieurs partitions, les fichiers de chacune vont dans leur propre sous-dossier, par exemple <code>volume2_exfat</code>. Chaque récupération s'enregistre dans un nouveau sous-dossier nommé par exemple <code>ReviveUSB_20261210_143000</code> à l'intérieur de ce dossier : une nouvelle récupération ne se mélange donc jamais à un résultat précédent et ne l'écrase pas.</li>
 </ol>
 <p>La méthode noms/chemins copie tous les fichiers qu'elle trouve, pas seulement les fichiers supprimés. C'est ce qu'il vous faut quand Windows indique que le lecteur « n'est pas accessible » ou vous demande de le formater : les fichiers sont en général toujours là, et ils reviennent avec leurs noms. Quand elle trouve à la fois des fichiers actuels et des fichiers supprimés, les fichiers supprimés vont dans un dossier à part, <code>_deleted_files</code>, pour qu'une ancienne copie ne se retrouve jamais à côté du fichier actuel. Le dossier de destination doit avoir autant d'espace libre que les fichiers en occupent ; s'il ne l'a pas, le journal vous prévient avant de commencer. Sur un lecteur FAT32 dont Windows a supprimé des fichiers, le journal peut lister des fichiers qui « peuvent avoir un contenu erroné » : Windows a effacé une partie de leur position de départ et, pour des types comme .bin, aucune signature ne permet de trouver le bon emplacement. Ouvrez-les avant de vous y fier.</p>
 <table>
@@ -285,13 +285,13 @@
 </tr>
 <tr>
 <td><strong>Formater</strong></td>
-<td>Effectue un formatage rapide du volume en NTFS avec le nom de volume <code>USB</code>. Vous saisissez <code>FORMAT &lt;lettre&gt;</code> pour confirmer</td>
+<td>Effectue un formatage rapide du volume avec le nom de volume <code>USB</code>. Une petite fenêtre demande le système de fichiers : FAT32 (par défaut jusqu'à 32 Go), exFAT (par défaut au-delà de 32 Go) ou NTFS. Vous saisissez <code>FORMAT &lt;lettre&gt;</code> pour confirmer</td>
 <td class="ta-center">Efface les données</td>
 <td class="ta-center">Oui</td>
 </tr>
 <tr>
 <td><strong>Reconstruire</strong></td>
-<td>Efface tout le disque, crée une nouvelle partition et la formate rapidement en NTFS avec le nom de volume <code>USB</code>. Vous saisissez <code>ERASE DISK &lt;numéro&gt;</code> pour confirmer</td>
+<td>Efface tout le disque, crée une nouvelle partition et la formate rapidement avec le nom de volume <code>USB</code> dans le système de fichiers choisi, comme pour <strong>Formater</strong>. Vous saisissez <code>ERASE DISK &lt;numéro&gt;</code> pour confirmer</td>
 <td class="ta-center">Efface les données</td>
 <td class="ta-center">Oui</td>
 </tr>
@@ -346,7 +346,7 @@
 <p><strong>Vérifier (chkdsk)</strong> et <strong>Formater</strong> ont besoin d'une lettre de lecteur. Si le lecteur n'en a pas, le programme vous indique d'utiliser plutôt <strong>Reconstruire</strong>. chkdsk ne peut pas non plus réparer un lecteur RAW, car il n'y a plus de système de fichiers à corriger.</p>
 <h3 id="73-ranimer-un-lecteur-raw">7.3 Ranimer un lecteur RAW</h3>
 <p>C'est le cas le plus courant. Sélectionnez le lecteur, cliquez sur <strong>Reconstruire</strong> et saisissez <code>ERASE DISK 2</code> (avec votre numéro de disque) quand on vous le demande. Cela prend généralement de quelques secondes à une minute. À la fin, le lecteur reçoit une nouvelle lettre de lecteur. Avant de lui confier des fichiers, cliquez sur <strong>Actualiser</strong>, sélectionnez le lecteur et lancez <strong>Tester le lecteur</strong>. L'étape 5 du chapitre 5 explique le résultat et comment remettre vos fichiers.</p>
-<p>Le nouveau système de fichiers est NTFS, que Windows sait lire et écrire. Si vous avez besoin du lecteur sur un Mac ou un autre appareil, reformatez-le ensuite avec cet appareil ou avec la boîte de dialogue de formatage de Windows.</p>
+<p>Avant le formatage, une petite fenêtre demande quel système de fichiers utiliser. FAT32 fonctionne avec presque tous les appareils (appareils photo, dashcams, autoradios, téléviseurs), mais un fichier ne peut pas atteindre 4 Go ou plus, et Windows ne formate en FAT32 que jusqu'à 32 Go. exFAT fonctionne avec Windows, Mac et la plupart des appareils récents, et accepte les gros fichiers. NTFS convient le mieux si le lecteur ne sert que sur des PC Windows ; un Mac peut le lire mais pas y écrire. Par défaut : FAT32 jusqu'à 32 Go, exFAT au-delà.</p>
 <h3 id="74-faire-le-ménage">7.4 Faire le ménage</h3>
 <p>Si vous avez créé une image auparavant et n'en avez plus besoin, supprimez le fichier image et le fichier de progression à côté, par exemple <code>disk2.img</code> et <code>disk2.img.state.json</code>.</p>
 <h3 id="75-si-la-réparation-échoue">7.5 Si la réparation échoue</h3>
