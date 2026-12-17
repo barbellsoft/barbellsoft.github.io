@@ -93,14 +93,20 @@ h1 .h1-sub { display: block; font-size: 17px; font-weight: 500; color: var(--mut
 .promise { max-width: 46em; margin: -6px 0 20px; color: var(--body); font-size: 16px; line-height: 1.7; border-left: 3px solid var(--brand); padding-left: 12px; word-break: keep-all; }
 .prose { max-width: 42em; }
 
-/* 첫 페이지: 브랜드 한 줄 + 프로그램 줄(반디소프트처럼) */
-.brand-lead { font-size: clamp(20px, 3.4vw, 26px); font-weight: 700; color: var(--ink); line-height: 1.4; margin: 6px 0 26px; max-width: 30em; }
-.product { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 24px; align-items: center; background: var(--card); border: 1px solid var(--hairline); border-radius: 14px; padding: 18px; margin-bottom: 18px; }
-.product h2 { display: flex; align-items: center; gap: 10px; font-size: 24px; }
-.product .tag { margin-bottom: 4px; }
-/* 첫 페이지 강조색은 맨 위 프로그램 단추 하나만 — 나머지 다운로드는 테두리 단추 */
-.product ~ .product .btn-primary { background: transparent; color: var(--ink); border-color: var(--hairline); }
-.product ~ .product .btn-primary:hover { background: transparent; border-color: var(--ink); color: var(--ink); }
+/* 첫 페이지: 대표 프로그램 하나를 크게 + 나머지는 한 줄씩. 주황 단추는 대표 프로그램에만 */
+.home-hero { margin: 20px 0 56px; }
+.home-name { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; font-size: 18px; font-weight: 700; color: var(--ink); }
+.home-hero h1 { font-size: clamp(28px, 5vw, 46px); line-height: 1.2; letter-spacing: -0.03em; max-width: 17em; margin: 0 0 24px; word-break: keep-all; overflow-wrap: break-word; text-wrap: balance; }
+.home-hero .btn-primary { min-height: 48px; padding: 12px 26px; font-size: 16px; }
+.home-hero .proof { margin: 0 0 28px; }
+.brand-lead { font-size: 20px; margin: 0 0 8px; }
+.product { display: grid; grid-template-columns: 36px minmax(0, 1fr) auto; gap: 4px 18px; align-items: center; padding: 18px 0; border-top: 1px solid var(--hairline); }
+.product h3 { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin: 0 0 2px; font-size: 18px; }
+.product h3 a { color: var(--ink); text-decoration: none; }
+.product h3 a:hover { color: var(--accent); text-decoration: underline; }
+.product p { margin: 0; }
+.product .btn-primary { min-height: 44px; background: transparent; color: var(--ink); border-color: var(--hairline); }
+.product .btn-primary:hover { background: transparent; border-color: var(--ink); color: var(--ink); }
 
 /* 스크린샷 */
 .shot { display: block; border: 1px solid var(--hairline); border-radius: var(--r); overflow: hidden; background: var(--bone); }
@@ -164,7 +170,7 @@ details > div { padding: 10px 16px 2px; }
 .prefs select { font: inherit; color: var(--ink); background: var(--card); border: 1px solid var(--hairline); border-radius: 6px; padding: 3px 6px; }
 
 @media (max-width: 720px) {
-  .product { grid-template-columns: 1fr; }
+  .product { grid-template-columns: 36px minmax(0, 1fr); align-items: start; } .product .btn { grid-column: 2; justify-self: start; margin-top: 8px; }
   .actions .btn { flex: 1 1 auto; }
 }
 
