@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://barbellsoft.goatcounter.com; base-uri 'none'; form-action 'none'">
+<title>Why you should image a failing drive before recovery | Barbellsoft</title>
+<meta name="description" content="A failing USB drive may not survive repeated recovery attempts, so copy it to an image file once and recover from the copy, step by step on Windows.">
+<link rel="canonical" href="https://barbellsoft.com/blog/why-image-the-drive-before-recovery.html">
+<link rel="alternate" hreflang="en" href="https://barbellsoft.com/blog/why-image-the-drive-before-recovery.html">
+<link rel="alternate" hreflang="ko" href="https://barbellsoft.com/ko/blog/why-image-the-drive-before-recovery.html">
+<link rel="alternate" hreflang="x-default" href="https://barbellsoft.com/blog/why-image-the-drive-before-recovery.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Barbellsoft">
+<meta property="og:title" content="Why you should image a failing drive before recovery | Barbellsoft">
+<meta property="og:description" content="A failing USB drive may not survive repeated recovery attempts, so copy it to an image file once and recover from the copy, step by step on Windows.">
+<meta property="og:url" content="https://barbellsoft.com/blog/why-image-the-drive-before-recovery.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://barbellsoft.com/img/og/screenshot-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Why you should image a failing drive before recovery | Barbellsoft">
+<meta name="twitter:description" content="A failing USB drive may not survive repeated recovery attempts, so copy it to an image file once and recover from the copy, step by step on Windows.">
+<meta name="twitter:image" content="https://barbellsoft.com/img/og/screenshot-en.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Why you should image a failing drive before recovery", "description": "A failing USB drive may not survive repeated recovery attempts, so copy it to an image file once and recover from the copy, step by step on Windows.", "datePublished": "2026-12-14", "inLanguage": "en", "url": "https://barbellsoft.com/blog/why-image-the-drive-before-recovery.html", "image": "https://barbellsoft.com/img/screenshot-en.png", "author": {"@id": "https://barbellsoft.com/#org"}, "publisher": {"@type": "Organization", "@id": "https://barbellsoft.com/#org", "name": "Barbellsoft", "url": "https://barbellsoft.com/", "logo": "https://barbellsoft.com/img/barbellsoft.svg", "sameAs": ["https://github.com/barbellsoft", "https://mastodon.social/@barbellsoft", "https://bsky.app/profile/barbellsoft.com"]}}</script>
+<meta name="fediverse:creator" content="@barbellsoft@mastodon.social">
+<meta name="p:domain_verify" content="d0e7993e92b70f06ff9ad1d7e57e5e55">
+<meta name="google-site-verification" content="kuPAFE-9gfX8pwjG-Sh6KBzYLEz_0T4jk_n8jKTvDiU">
+<meta name="naver-site-verification" content="28209335732750759de9bda32b4e2206d48731d2">
+<link rel="icon" href="../img/barbellsoft.svg?v=ecd6ffa7" type="image/svg+xml">
+<link rel="icon" href="../img/icon-96.png?v=22b56a12" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png?v=f9686b1e">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#1c1c1c">
+<link rel="stylesheet" href="../style.css?v=d8aad758">
+<meta name="google-adsense-account" content="ca-pub-3954424837501873">
+<script src="../theme.js?v=fd2f7cbd"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap"><a class="brand" href="../index.html"><img src="../img/barbellsoft.svg?v=ecd6ffa7" alt="" width="28" height="28"><span class="word">Barbell<em>soft</em></span></a><nav class="nav" aria-label="Main"><a href="../chatda/index.html">Chatda</a><a href="../revive/index.html">ReviveUSB</a><a href="../revivebasket/index.html">ReviveBasket</a><a href="../revivefix/index.html">ReviveFix</a><a href="../pastefit/index.html">PasteFit</a><a href="../launcher/index.html">Barbell Launcher</a><a href="../about.html">About</a><a href="../blog/index.html" aria-current="page">Blog</a><a href="../tools/">Calculators</a></nav></div></header>
+
+<main id="main"><div class="wrap">
+<p class="meta"><a href="index.html">Blog</a> · 2026-12-14</p><h1>Why you should image a failing drive before recovery</h1><div class="doc prose"><p>Your USB drive has started acting up. Windows may say "You need to format the disk before you can use it", your files may have vanished, or the drive may show up as RAW. You want the files back, and the advice you keep finding starts with a step that feels like a detour: copy the whole drive to an image file first, then recover from the copy. That step only costs time and disk space, and it protects your files more than anything else you can do right now.</p>
+<h2 id="why-a-copy-is-safer-than-the-drive">Why a copy is safer than the drive</h2>
+<p>An image is a byte-for-byte copy of the drive in one file, usually ending in <code>.img</code>. It holds the whole drive, not only the files you can see. The space where deleted files still sit is in there, and so is the index that records each file's name and folder.</p>
+<p>Dragging files out in File Explorer doesn't give you that. You only get the files that are still visible, and a drive that shows as RAW has a broken index, so Windows can't read it at all.</p>
+<p>The main reason to image first is that a failing drive may not last. Reading it directly is riskier than reading a copy, and every recovery attempt on the drive reads it again. With an image, you read the drive once. After that it can stop working completely and you still have everything that was copied.</p>
+<p>The copy also lets you take your time. Recovery is often trial and error: one method brings files back with their names, another finds photos and videos by their content. On an image you can run either one as many times as you need, and each run reads a file on your PC instead of the drive.</p>
+<h2 id="before-you-start">Before you start</h2>
+<p>Stop using the drive. When you delete a file, the data usually stays where it was and only the entry pointing to it is removed. A new file saved to the drive can land right on top of it, and then it can't be recovered. So don't copy anything onto the drive, don't format it, and don't accept when Windows offers to scan and repair it. All of those write to the drive. Making an image only reads it.</p>
+<p>ReviveUSB is a Windows tool built around this order: it copies the drive to an image, recovers files from the copy, then repairs the drive. It is free up to 500 MB of recovered files per recovery. You need a Windows 10 or 11 PC (64-bit) and administrator rights, which it needs to read the disk directly. You also need free space on another drive as large as the broken one: a 128 GB drive needs 128 GB free.</p>
+<p>ReviveUSB is not code-signed yet, so Windows SmartScreen may warn about it. Download <code>ReviveUSB.exe</code> from the <a href="../revive/download.html">download page</a> and check it in PowerShell with <code>Get-FileHash .\ReviveUSB.exe -Algorithm SHA256</code>. If the value matches the one on that page, choose <strong>More info</strong>, then <strong>Run anyway</strong>.</p>
+<h2 id="making-the-image-with-reviveusb">Making the image with ReviveUSB</h2>
+<ol>
+<li>Run <code>ReviveUSB.exe</code> and allow administrator rights.</li>
+<li>Click <strong>Refresh</strong> and select your drive in the list.</li>
+<li>Click <strong>Back up to image</strong> and choose where to save the file. The suggested name is <code>diskN.img</code>, where N is the disk number. Pick a different drive. If you choose a place on the drive you're recovering, ReviveUSB refuses and asks for another one.</li>
+<li>Let it run. The progress bar shows the percentage and how much has been copied.</li>
+</ol>
+<p>ReviveUSB only reads the original drive during this step. It skips regions it can't read so the copy keeps moving instead of stalling. If some regions couldn't be read, it then asks whether to retry them sector by sector. That can rescue more of your data, but on a badly damaged drive it can take a long time.</p>
+<p>You don't have to finish in one sitting. Close the window to stop; progress is saved every two seconds. To continue, select the same drive, click <strong>Back up to image</strong> and pick the same file. If Windows asks whether to replace it, answer Yes. The log shows <code>Resuming image</code> and the copy picks up where it left off. If the file belongs to a different drive, ReviveUSB stops instead of mixing the two, and you choose a new file name.</p>
+<p>Imaging has no limit in the free version.</p>
+<h2 id="recovering-from-the-image">Recovering from the image</h2>
+<p>Click <strong>Recover files (names/paths)</strong> first. If a disk is still selected in the list, the program asks whether to read that disk directly. Click <strong>No</strong> and choose your <code>.img</code> file, then pick a folder on a healthy drive. This method reads NTFS, FAT32 and exFAT, often even when Windows shows the drive as RAW, and brings back current and deleted files with their names and folders.</p>
+<p>If it can't detect the filesystem or finds nothing, run <strong>Recover files (signature)</strong> on the same image. It looks for JPEG, PNG, GIF, BMP, PDF and ZIP files, and MP4, MOV, 3GP, M4A and HEIC files, by their content. Names are lost this way, so the files come back numbered.</p>
+<p>Each run saves into a new subfolder, so trying again never overwrites an earlier result. If the image is unfinished or has unreadable areas, ReviveUSB warns you at the end.</p>
+<p>ReviveUSB Pro removes the 500 MB limit for a one-time US$29.99.</p>
+<h2 id="when-it-doesnt-go-to-plan">When it doesn't go to plan</h2>
+<p>If the backup is slow from start to finish, with an estimate of 100 hours or more, the cause is usually the drive or the connection, since bad regions are already skipped. Plug the drive straight into a USB 3.0 port on the back of the PC, without a hub or extension cable. If that doesn't help, swap the cable, then try another PC. Close ReviveUSB before you move the drive, then back up to the same file to continue.</p>
+<p>If you're short on time, you can close the program partway and run <strong>Recover files (signature)</strong> on the image you have so far. It recovers files from the part that was copied.</p>
+<p>Some recovered files may not open. A file stored in a region that couldn't be read is missing that part in the image too, so it can't come back complete. Try both recovery buttons before you give up on it.</p>
+<p>If the list shows "Firmware failure (ROM mode)" or "No storage (size 0)", there is nothing to read, so backup is turned off. Unplug the drive and plug it back in. If it comes back with its normal name, back it up right away. If it doesn't, ReviveUSB can't read it. Software also can't help when the data has been overwritten or the flash chip itself is dead. A professional data recovery service is the remaining option then, and even that can't guarantee your files come back.</p>
+<p>Once your files are safe on your PC, you can repair the drive; the <a href="../revive/help.html">help page</a> explains how. Keep the image until you have checked the recovered files, then delete it along with the progress file next to it, for example <code>disk2.img</code> and <code>disk2.img.state.json</code>.</p></div><aside class="callout post-cta"><p><strong>ReviveUSB</strong> · Broken USB? Get your files back, free up to 500 MB, and fix the drive. (Windows 10 / 11). No ads.</p><div class="actions"><a class="btn btn-primary" href="../revive/download.html">Download ReviveUSB</a><a class="btn btn-outline" href="../revive/index.html">Learn more</a></div></aside>
+</div></main>
+<footer class="site-footer"><div class="wrap"><nav aria-label="Footer"><a href="../chatda/index.html">Chatda</a><a href="../revive/index.html">ReviveUSB</a><a href="../revivebasket/index.html">ReviveBasket</a><a href="../revivefix/index.html">ReviveFix</a><a href="../pastefit/index.html">PasteFit</a><a href="../launcher/index.html">Barbell Launcher</a><a href="../about.html">About</a><a href="../feedback.html">Feedback</a><a href="../donate.html">Donate</a><a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a><a href="../refund.html">Refunds</a><a href="../tools.html">Free tools</a><a href="../tools/" lang="en">Calculators</a><a id="contact-link" href="#" hidden>Contact</a><a rel="me" href="https://mastodon.social/@barbellsoft">Mastodon</a><a href="https://bsky.app/profile/barbellsoft.com">Bluesky</a></nav><div class="prefs"><span>Language: <a href="../blog/why-image-the-drive-before-recovery.html" lang="en" aria-current="true">English</a> · <a href="../ko/blog/why-image-the-drive-before-recovery.html" lang="ko">한국어</a> · <a href="../ja/index.html" lang="ja">日本語</a> · <a href="../zh-cn/index.html" lang="zh-CN">简体中文</a> · <a href="../zh-tw/index.html" lang="zh-TW">繁體中文</a> · <a href="../es/index.html" lang="es">Español</a> · <a href="../de/index.html" lang="de">Deutsch</a> · <a href="../fr/index.html" lang="fr">Français</a> · <a href="../pt-br/index.html" lang="pt-BR">Português (Brasil)</a> · <a href="../ru/index.html" lang="ru">Русский</a> · <a href="../vi/index.html" lang="vi">Tiếng Việt</a></span><label>Theme <select id="theme-select"><option value="auto">Default</option><option value="dark">Dark</option><option value="light">Light</option></select></label></div><p>© 2026 Barbellsoft. Provided as is, with no warranty.</p></div></footer>
+<script src="../config.js?v=69a915c9"></script>
+<script src="../site.js?v=8575d8b0"></script>
+</body>
+</html>
