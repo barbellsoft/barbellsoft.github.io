@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://barbellsoft.goatcounter.com; base-uri 'none'; form-action 'none'">
+<title>Recover files from an exFAT drive Windows or Mac won&#x27;t open | Barbellsoft</title>
+<meta name="description" content="An exFAT drive shared between Windows and a Mac stopped opening: copy it first, get the files out with their names, then reformat it.">
+<link rel="canonical" href="https://barbellsoft.com/blog/recover-files-from-exfat-drive.html">
+<link rel="alternate" hreflang="en" href="https://barbellsoft.com/blog/recover-files-from-exfat-drive.html">
+<link rel="alternate" hreflang="ko" href="https://barbellsoft.com/ko/blog/recover-files-from-exfat-drive.html">
+<link rel="alternate" hreflang="x-default" href="https://barbellsoft.com/blog/recover-files-from-exfat-drive.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Barbellsoft">
+<meta property="og:title" content="Recover files from an exFAT drive Windows or Mac won&#x27;t open | Barbellsoft">
+<meta property="og:description" content="An exFAT drive shared between Windows and a Mac stopped opening: copy it first, get the files out with their names, then reformat it.">
+<meta property="og:url" content="https://barbellsoft.com/blog/recover-files-from-exfat-drive.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://barbellsoft.com/img/og/screenshot-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Recover files from an exFAT drive Windows or Mac won&#x27;t open | Barbellsoft">
+<meta name="twitter:description" content="An exFAT drive shared between Windows and a Mac stopped opening: copy it first, get the files out with their names, then reformat it.">
+<meta name="twitter:image" content="https://barbellsoft.com/img/og/screenshot-en.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Recover files from an exFAT drive Windows or Mac won't open", "description": "An exFAT drive shared between Windows and a Mac stopped opening: copy it first, get the files out with their names, then reformat it.", "datePublished": "2026-12-21", "inLanguage": "en", "url": "https://barbellsoft.com/blog/recover-files-from-exfat-drive.html", "image": "https://barbellsoft.com/img/screenshot-en.png", "author": {"@id": "https://barbellsoft.com/#org"}, "publisher": {"@type": "Organization", "@id": "https://barbellsoft.com/#org", "name": "Barbellsoft", "url": "https://barbellsoft.com/", "logo": "https://barbellsoft.com/img/barbellsoft.svg", "sameAs": ["https://github.com/barbellsoft", "https://mastodon.social/@barbellsoft", "https://bsky.app/profile/barbellsoft.com"]}}</script>
+<meta name="fediverse:creator" content="@barbellsoft@mastodon.social">
+<meta name="p:domain_verify" content="d0e7993e92b70f06ff9ad1d7e57e5e55">
+<meta name="google-site-verification" content="kuPAFE-9gfX8pwjG-Sh6KBzYLEz_0T4jk_n8jKTvDiU">
+<meta name="naver-site-verification" content="28209335732750759de9bda32b4e2206d48731d2">
+<link rel="icon" href="../img/barbellsoft.svg?v=ecd6ffa7" type="image/svg+xml">
+<link rel="icon" href="../img/icon-96.png?v=22b56a12" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png?v=f9686b1e">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#1c1c1c">
+<link rel="stylesheet" href="../style.css?v=d8aad758">
+<meta name="google-adsense-account" content="ca-pub-3954424837501873">
+<script src="../theme.js?v=fd2f7cbd"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap"><a class="brand" href="../index.html"><img src="../img/barbellsoft.svg?v=ecd6ffa7" alt="" width="28" height="28"><span class="word">Barbell<em>soft</em></span></a><nav class="nav" aria-label="Main"><a href="../chatda/index.html">Chatda</a><a href="../revive/index.html">ReviveUSB</a><a href="../revivebasket/index.html">ReviveBasket</a><a href="../revivefix/index.html">ReviveFix</a><a href="../pastefit/index.html">PasteFit</a><a href="../launcher/index.html">Barbell Launcher</a><a href="../about.html">About</a><a href="../blog/index.html" aria-current="page">Blog</a><a href="../tools/">Calculators</a></nav></div></header>
+
+<main id="main"><div class="wrap">
+<p class="meta"><a href="index.html">Blog</a> · 2026-12-21</p><h1>Recover files from an exFAT drive Windows or Mac won&#x27;t open</h1><div class="doc prose"><p>You use an external drive or a USB stick on both a Windows PC and a Mac, so it was formatted as exFAT. Then one day it stops opening. Windows says you need to format the disk before you can use it, or that the drive is not accessible. The Mac says it can't read the disk and offers to initialize it. Don't accept either offer yet. Usually the files are still on the drive, and only the index that points to them is damaged.</p>
+<h2 id="what-is-going-on">What is going on</h2>
+<p>exFAT is the usual format for a drive that moves between Windows and a Mac, because both can use it and it handles large files. Like any filesystem, it keeps an index of which file lives where and under what name. When that index is damaged, the computer can't mount the drive, and Windows shows it as RAW. One wrong value in the index is enough. It often happens after the drive was unplugged, or lost power, while something was still being written.</p>
+<p>Formatting or initializing writes a fresh, empty index over the old one. The names and folders are gone, and anything you save afterwards can land on top of the data you want back.</p>
+<h2 id="before-you-do-anything-else">Before you do anything else</h2>
+<p>Until your files are copied somewhere safe:</p>
+<ul>
+<li>Don't format it in Windows, and don't initialize or erase it on the Mac.</li>
+<li>Don't let Windows scan and repair it, and leave Disk Utility's First Aid alone for now. Both write to the drive.</li>
+<li>Don't save or copy anything onto it.</li>
+</ul>
+<p>Reading from it is fine. If you only have a Mac, you will need a Windows PC for the rest, because ReviveUSB runs only on Windows 10 or 11 (64-bit).</p>
+<h2 id="getting-the-files-out-with-reviveusb">Getting the files out with ReviveUSB</h2>
+<p>ReviveUSB copies the drive to an image file first, recovers from that copy, and repairs the drive last. It reads exFAT itself, along with NTFS and FAT32, and can bring back current and deleted files with their names even when Windows won't open the drive. It needs administrator rights because it reads the disk directly.</p>
+<p>Plan for two things. The image needs free space on another drive equal to the full capacity of the broken one: a 128 GB stick needs 128 GB free. Also, the free version saves up to 500 MB of recovered files per recovery. It still finds every file and tells you how many more it could save, and ReviveUSB Pro removes the limit for a one-time US$29.99.</p>
+<p>It isn't code-signed yet, so SmartScreen may warn about it. Compare the file's SHA-256 with the one on the <a href="../revive/download.html">download page</a>, and if it matches, choose <strong>More info</strong>, then <strong>Run anyway</strong>.</p>
+<h3 id="1-select-the-drive">1. Select the drive</h3>
+<p>Run <code>ReviveUSB.exe</code>, allow administrator rights, and check that the window says <strong>Administrator: ON</strong>. Click <strong>Refresh</strong> and click your drive in the list. The <strong>Filesystem</strong> column may say RAW.</p>
+<h3 id="2-back-up-to-an-image">2. Back up to an image</h3>
+<p>Click <strong>Back up to image</strong> and save the image on a different drive. The original is only read. Regions that can't be read are skipped so the copy doesn't stall, and at the end the program asks whether to retry them sector by sector.</p>
+<p>You can close the window and carry on later: click <strong>Back up to image</strong> again, choose the same file, answer Yes when Windows asks whether to replace it, and the log shows <code>Resuming image</code>.</p>
+<h3 id="3-recover-files-with-their-names">3. Recover files with their names</h3>
+<p>Click <strong>Recover files (names/paths)</strong>, pick the image, and choose a folder on a healthy drive. Try this first even when the drive shows as RAW. It copies every file it can find, not only deleted ones, with their names and folders. Deleted files go into a separate <code>_deleted_files</code> folder, and that includes files inside folders that were deleted as a whole. If a deleted file was later overwritten by a newer one, it is listed with a warning that its contents are probably wrong.</p>
+<p>If the boot sector at the start of the volume is damaged, ReviveUSB reads the backup copy. Large external drives that use 4096-byte sectors are read in their own sector size, so their partition tables and backup boot sectors are still found. If the drive has several partitions, each one's files go into their own subfolder, such as <code>volume2_exfat</code>.</p>
+<h3 id="4-if-that-finds-nothing-recover-by-signature">4. If that finds nothing, recover by signature</h3>
+<p>If ReviveUSB says it could not detect the filesystem, or finds nothing, click <strong>Recover files (signature)</strong> on the same image. It finds files by their content, including JPEG, PNG and HEIC photos, MP4 and MOV video, PDF, ZIP and older Office files. Names are lost this way, so files come back numbered, like <code>jpg_00001_@...</code>. Newer Office files such as docx are ZIP files inside, so they arrive as <code>.zip</code>; rename them.</p>
+<h2 id="making-the-drive-work-on-both-computers-again">Making the drive work on both computers again</h2>
+<p>Repair the drive only after the recovered files are on your PC. If it still has a drive letter, <strong>Format</strong> is enough. If it is RAW with no letter, use <strong>Full rebuild</strong>, which wipes the whole disk and creates a new partition. Each asks you to type a confirmation, such as <code>FORMAT E</code> or <code>ERASE DISK 2</code>, and each asks which file system to use.</p>
+<p>Pick exFAT if the drive will keep moving between Windows and a Mac. It is the default above 32 GB, but on a drive of 32 GB or less the default is FAT32, which can't hold a single file of 4 GB or more, so change it. NTFS is a poor fit for a shared drive, because a Mac can read it but not write to it.</p>
+<p>Before writing anything, ReviveUSB reads the drive to check whether its controller is failing. If it sees signs of that, it won't repair the drive and says why in the log. After a repair, click <strong>Refresh</strong>, select the drive and run <strong>Test drive</strong>. The full test is slow, but it catches drives that lose data or fake their capacity. If it passes, <strong>Copy files back</strong> puts the recovered files on the drive and reads each one back to compare it with the original. Keep the copy on your PC as well.</p>
+<h2 id="if-it-doesnt-work">If it doesn't work</h2>
+<p>If recovered files won't open, they may have been fragmented, so only the first part came back, or they sat in regions that couldn't be read. Try both recovery buttons on the image.</p>
+<p>If the list shows "Firmware failure (ROM mode)" or "No storage (size 0)", there is nothing to read. Unplug the drive and plug it back in, and if it returns with its normal name, back it up straight away.</p>
+<p>If the drive turns RAW again soon after a rebuild, or keeps disconnecting, replace it. And if the data was overwritten or the hardware itself has failed, no software can bring it back; a professional data recovery service is the remaining option. The <a href="../revive/help.html">manual</a> explains every button, and the <a href="../revive/faq.html">FAQ</a> answers the common questions.</p></div><aside class="callout post-cta"><p><strong>ReviveUSB</strong> · Broken USB? Get your files back, free up to 500 MB, and fix the drive. (Windows 10 / 11). No ads.</p><div class="actions"><a class="btn btn-primary" href="../revive/download.html">Download ReviveUSB</a><a class="btn btn-outline" href="../revive/index.html">Learn more</a></div></aside>
+</div></main>
+<footer class="site-footer"><div class="wrap"><nav aria-label="Footer"><a href="../chatda/index.html">Chatda</a><a href="../revive/index.html">ReviveUSB</a><a href="../revivebasket/index.html">ReviveBasket</a><a href="../revivefix/index.html">ReviveFix</a><a href="../pastefit/index.html">PasteFit</a><a href="../launcher/index.html">Barbell Launcher</a><a href="../about.html">About</a><a href="../feedback.html">Feedback</a><a href="../donate.html">Donate</a><a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a><a href="../refund.html">Refunds</a><a href="../tools.html">Free tools</a><a href="../tools/" lang="en">Calculators</a><a id="contact-link" href="#" hidden>Contact</a><a rel="me" href="https://mastodon.social/@barbellsoft">Mastodon</a><a href="https://bsky.app/profile/barbellsoft.com">Bluesky</a></nav><div class="prefs"><span>Language: <a href="../blog/recover-files-from-exfat-drive.html" lang="en" aria-current="true">English</a> · <a href="../ko/blog/recover-files-from-exfat-drive.html" lang="ko">한국어</a> · <a href="../ja/index.html" lang="ja">日本語</a> · <a href="../zh-cn/index.html" lang="zh-CN">简体中文</a> · <a href="../zh-tw/index.html" lang="zh-TW">繁體中文</a> · <a href="../es/index.html" lang="es">Español</a> · <a href="../de/index.html" lang="de">Deutsch</a> · <a href="../fr/index.html" lang="fr">Français</a> · <a href="../pt-br/index.html" lang="pt-BR">Português (Brasil)</a> · <a href="../ru/index.html" lang="ru">Русский</a> · <a href="../vi/index.html" lang="vi">Tiếng Việt</a></span><label>Theme <select id="theme-select"><option value="auto">Default</option><option value="dark">Dark</option><option value="light">Light</option></select></label></div><p>© 2026 Barbellsoft. Provided as is, with no warranty.</p></div></footer>
+<script src="../config.js?v=69a915c9"></script>
+<script src="../site.js?v=8575d8b0"></script>
+</body>
+</html>
