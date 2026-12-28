@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://barbellsoft.goatcounter.com; base-uri 'none'; form-action 'none'">
+<title>How to fix and test a USB drive after recovering your files | Barbellsoft</title>
+<meta name="description" content="How to repair or format a USB stick once your files are safe, and how to test that it really stores data before you trust it again.">
+<link rel="canonical" href="https://barbellsoft.com/blog/fix-usb-drive-after-recovering-files.html">
+<link rel="alternate" hreflang="en" href="https://barbellsoft.com/blog/fix-usb-drive-after-recovering-files.html">
+<link rel="alternate" hreflang="ko" href="https://barbellsoft.com/ko/blog/fix-usb-drive-after-recovering-files.html">
+<link rel="alternate" hreflang="x-default" href="https://barbellsoft.com/blog/fix-usb-drive-after-recovering-files.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Barbellsoft">
+<meta property="og:title" content="How to fix and test a USB drive after recovering your files | Barbellsoft">
+<meta property="og:description" content="How to repair or format a USB stick once your files are safe, and how to test that it really stores data before you trust it again.">
+<meta property="og:url" content="https://barbellsoft.com/blog/fix-usb-drive-after-recovering-files.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://barbellsoft.com/img/og/screenshot-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to fix and test a USB drive after recovering your files | Barbellsoft">
+<meta name="twitter:description" content="How to repair or format a USB stick once your files are safe, and how to test that it really stores data before you trust it again.">
+<meta name="twitter:image" content="https://barbellsoft.com/img/og/screenshot-en.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How to fix and test a USB drive after recovering your files", "description": "How to repair or format a USB stick once your files are safe, and how to test that it really stores data before you trust it again.", "datePublished": "2026-12-28", "inLanguage": "en", "url": "https://barbellsoft.com/blog/fix-usb-drive-after-recovering-files.html", "image": "https://barbellsoft.com/img/screenshot-en.png", "author": {"@id": "https://barbellsoft.com/#org"}, "publisher": {"@type": "Organization", "@id": "https://barbellsoft.com/#org", "name": "Barbellsoft", "url": "https://barbellsoft.com/", "logo": "https://barbellsoft.com/img/barbellsoft.svg", "sameAs": ["https://github.com/barbellsoft", "https://mastodon.social/@barbellsoft", "https://bsky.app/profile/barbellsoft.com"]}}</script>
+<meta name="fediverse:creator" content="@barbellsoft@mastodon.social">
+<meta name="p:domain_verify" content="d0e7993e92b70f06ff9ad1d7e57e5e55">
+<meta name="google-site-verification" content="kuPAFE-9gfX8pwjG-Sh6KBzYLEz_0T4jk_n8jKTvDiU">
+<meta name="naver-site-verification" content="28209335732750759de9bda32b4e2206d48731d2">
+<link rel="icon" href="../img/barbellsoft.svg?v=ecd6ffa7" type="image/svg+xml">
+<link rel="icon" href="../img/icon-96.png?v=22b56a12" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png?v=f9686b1e">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#1c1c1c">
+<link rel="stylesheet" href="../style.css?v=d8aad758">
+<meta name="google-adsense-account" content="ca-pub-3954424837501873">
+<script src="../theme.js?v=fd2f7cbd"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap"><a class="brand" href="../index.html"><img src="../img/barbellsoft.svg?v=ecd6ffa7" alt="" width="28" height="28"><span class="word">Barbell<em>soft</em></span></a><nav class="nav" aria-label="Main"><a href="../chatda/index.html">Chatda</a><a href="../revive/index.html">ReviveUSB</a><a href="../revivebasket/index.html">ReviveBasket</a><a href="../revivefix/index.html">ReviveFix</a><a href="../pastefit/index.html">PasteFit</a><a href="../launcher/index.html">Barbell Launcher</a><a href="../about.html">About</a><a href="../blog/index.html" aria-current="page">Blog</a><a href="../tools/">Calculators</a></nav></div></header>
+
+<main id="main"><div class="wrap">
+<p class="meta"><a href="index.html">Blog</a> · 2026-12-28</p><h1>How to fix and test a USB drive after recovering your files</h1><div class="doc prose"><p>You got your files off the USB stick, and now the stick itself is the problem that's left. Windows still asks you to format it, or shows it as RAW, or it opens but some files give errors. You could just format it, but a format can finish normally on a stick that no longer stores data properly, and you only find out when the next file won't open.</p>
+<p>So first make the drive usable, then find out whether you can trust it.</p>
+<h2 id="before-you-erase-anything">Before you erase anything</h2>
+<p>Repairing writes to the drive, and formatting erases it for good. Check a few things on your PC first:</p>
+<ul>
+<li>Open a good number of the recovered files, including the ones you care about most. A file can come back with the right name and still be damaged inside.</li>
+<li>Make sure they're saved on your PC or another healthy drive, not on the stick.</li>
+<li>If you made an image of the drive, keep it until you've finished everything below. It's your way back if you notice a missing folder.</li>
+</ul>
+<p>If something is missing, go back to recovery before you repair anything.</p>
+<h2 id="is-the-stick-worth-repairing">Is the stick worth repairing?</h2>
+<p>If the drive was unplugged at a bad moment and only its filesystem or partition is damaged, the hardware may be fine and a repair usually sorts it out.</p>
+<p>It's different if the stick keeps disconnecting, or if parts of it couldn't be read while you were copying it. Repair writes a lot, and a failing drive can stop working entirely in the middle of a large write. I'd replace that one.</p>
+<h2 id="repairing-the-drive-with-reviveusb">Repairing the drive with ReviveUSB</h2>
+<p>ReviveUSB has the repair, the test and the copying back in one window. It's a single exe for Windows 10 or 11 (64-bit), with nothing to install, and repair needs administrator rights. Repair and copying files back have no limit. Recovery is free up to 500 MB of recovered files each time, and ReviveUSB Pro removes that limit for a one-time US$29.99.</p>
+<p>It isn't code-signed yet, so Windows SmartScreen may warn you. Compare the file's SHA-256 with the one on the <a href="../revive/download.html">download page</a>. If it matches, choose <strong>More info</strong>, then <strong>Run anyway</strong>.</p>
+<h3 id="1-select-the-right-drive">1. Select the right drive</h3>
+<p>Run <code>ReviveUSB.exe</code>, allow administrator rights and check that the window says <strong>Administrator: ON</strong>. Click <strong>Refresh</strong>, then click your drive. Only USB disks are listed unless you tick <strong>Show internal disks (caution)</strong>, so leave that unticked. Check the name and size, because you can't undo the next step.</p>
+<h3 id="2-choose-the-repair-that-fits">2. Choose the repair that fits</h3>
+<ul>
+<li><strong>Check (chkdsk)</strong> is for a drive that has a letter but has corrupted files or read errors. It fixes filesystem errors and keeps the data. It can't repair a RAW drive.</li>
+<li><strong>Format</strong> is for a drive that has a letter and that you want to wipe. You confirm by typing <code>FORMAT</code> and the letter, for example <code>FORMAT E</code>.</li>
+<li><strong>Full rebuild</strong> is for a drive that is RAW, has no letter or has damaged partitions. It wipes the whole disk, creates a new partition and formats it. You type <code>ERASE DISK</code> and the disk number, for example <code>ERASE DISK 2</code>. It usually takes a few seconds to a minute.</li>
+</ul>
+<p>Before any of these writes anything, ReviveUSB checks the drive by reading only. If it sees signs that the controller is failing, it won't repair the drive and says why in the log. You can't force it. That's annoying, but it means the stick should be replaced.</p>
+<h3 id="3-pick-a-file-system">3. Pick a file system</h3>
+<p><strong>Format</strong> and <strong>Full rebuild</strong> ask which file system to use. The default is FAT32 up to 32 GB and exFAT above that.</p>
+<p>FAT32 works with almost every device, including cameras, car stereos and TVs, but it can't hold a single file of 4 GB or larger. exFAT handles large files and works with Windows, Mac and most newer devices. NTFS is best if the drive is only used on Windows PCs, since a Mac can read it but not write to it.</p>
+<h3 id="4-test-it-before-you-use-it">4. Test it before you use it</h3>
+<p><strong>Format</strong> and <strong>Full rebuild</strong> do a quick format, which doesn't show whether the drive can hold data. <strong>Test drive</strong> does.</p>
+<p>Click <strong>Refresh</strong> and select the drive again, since its letter may have changed. Then click <strong>Test drive</strong> and choose <strong>Yes</strong> to test all free space, or <strong>No</strong> for a quick 1 GB test. I'd choose <strong>Yes</strong>. It's slow, but it's the one that finds drives that fake their capacity. Do it while the drive is still empty, because only free space gets tested.</p>
+<p>The program writes test data into a <code>_revive_test</code> folder, reads it back from the drive instead of the Windows cache, compares it and deletes the folder. Then read the log:</p>
+<ul>
+<li>A pass says how much was written and read back with no errors.</li>
+<li>A failure says how much didn't read back correctly. Replace the drive.</li>
+<li>If the log says the drive probably holds less than it claims, its capacity is fake. Don't put your files on it.</li>
+<li>If the drive stopped responding partway, it can't hold data reliably. Replace it.</li>
+</ul>
+<h3 id="5-put-your-files-back">5. Put your files back</h3>
+<p>After a pass, click <strong>Copy files back</strong> and select the folder on your PC that holds the recovered files. If the drive is too small, the program says so before it writes anything. It keeps your folder structure and leaves files already on the drive alone.</p>
+<p>Then it reads every file back and compares its SHA-256 with the original. If some don't match, the log lists them, and you shouldn't keep important files on that drive.</p>
+<h2 id="if-the-repair-fails">If the repair fails</h2>
+<p>Unplug the drive, plug it back in, click <strong>Refresh</strong> and try again. Windows may have been holding the disk locked. Close anything else that might be using it, such as antivirus or Explorer previews.</p>
+<p>If it still fails, or the status stays <code>Unhealthy</code>, the hardware is probably failing and software can't fix that.</p>
+<p>If the list showed "Firmware failure (ROM mode)" or "No storage (size 0)" and the drive came back after you replugged it, back it up first. Repair and <strong>Copy files back</strong> stay off for that drive until it passes <strong>Test drive</strong> on the whole free space. The 1 GB test doesn't count.</p>
+<h2 id="using-the-stick-from-now-on">Using the stick from now on</h2>
+<p>A pass means the drive stored the test data correctly today. It doesn't promise anything about next month. <strong>Health check</strong> can show wear and read errors on some drives, but most USB sticks don't report those numbers.</p>
+<p>So use the stick for carrying files around, and never let it hold the only copy of something important. Keep the recovered files on your PC even after they've been copied back. If the stick turns RAW again soon after a rebuild, or keeps disconnecting, replace it.</p>
+<p>Once you no longer need the image, delete it and the progress file next to it (<code>disk2.img</code> and <code>disk2.img.state.json</code>, for example). The <a href="../revive/help.html">ReviveUSB manual</a> explains every button, and the <a href="../revive/faq.html">FAQ</a> covers the common questions.</p></div><aside class="callout post-cta"><p><strong>ReviveUSB</strong> · Broken USB? Get your files back, free up to 500 MB, and fix the drive. (Windows 10 / 11). No ads.</p><div class="actions"><a class="btn btn-primary" href="../revive/download.html">Download ReviveUSB</a><a class="btn btn-outline" href="../revive/index.html">Learn more</a></div></aside>
+</div></main>
+<footer class="site-footer"><div class="wrap"><nav aria-label="Footer"><a href="../chatda/index.html">Chatda</a><a href="../revive/index.html">ReviveUSB</a><a href="../revivebasket/index.html">ReviveBasket</a><a href="../revivefix/index.html">ReviveFix</a><a href="../pastefit/index.html">PasteFit</a><a href="../launcher/index.html">Barbell Launcher</a><a href="../about.html">About</a><a href="../feedback.html">Feedback</a><a href="../donate.html">Donate</a><a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a><a href="../refund.html">Refunds</a><a href="../tools.html">Free tools</a><a href="../tools/" lang="en">Calculators</a><a id="contact-link" href="#" hidden>Contact</a><a rel="me" href="https://mastodon.social/@barbellsoft">Mastodon</a><a href="https://bsky.app/profile/barbellsoft.com">Bluesky</a></nav><div class="prefs"><span>Language: <a href="../blog/fix-usb-drive-after-recovering-files.html" lang="en" aria-current="true">English</a> · <a href="../ko/blog/fix-usb-drive-after-recovering-files.html" lang="ko">한국어</a> · <a href="../ja/index.html" lang="ja">日本語</a> · <a href="../zh-cn/index.html" lang="zh-CN">简体中文</a> · <a href="../zh-tw/index.html" lang="zh-TW">繁體中文</a> · <a href="../es/index.html" lang="es">Español</a> · <a href="../de/index.html" lang="de">Deutsch</a> · <a href="../fr/index.html" lang="fr">Français</a> · <a href="../pt-br/index.html" lang="pt-BR">Português (Brasil)</a> · <a href="../ru/index.html" lang="ru">Русский</a> · <a href="../vi/index.html" lang="vi">Tiếng Việt</a></span><label>Theme <select id="theme-select"><option value="auto">Default</option><option value="dark">Dark</option><option value="light">Light</option></select></label></div><p>© 2026 Barbellsoft. Provided as is, with no warranty.</p></div></footer>
+<script src="../config.js?v=69a915c9"></script>
+<script src="../site.js?v=8575d8b0"></script>
+</body>
+</html>
